@@ -31,4 +31,6 @@ logs/
 .pytest_cache/
 .coverage
 
+#docs
+docs/
 
