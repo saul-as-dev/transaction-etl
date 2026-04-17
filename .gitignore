@@ -1,0 +1,23 @@
+#virtual enviroments
+venv/
+env/
+.venv/
+
+
+#python cache files
+__cache__/
+*.pyc
+*.pyo
+*pyd
+.pytest_cache/
+
+
+#Data files to large
+data/raw/
+data/quarentine/
+data/processed/
+data/archived/
+
+#logs
+logs/
+
