@@ -1,5 +1,5 @@
 #virtual enviroments
-venv/
+venv/*
 env/
 .venv/
 
@@ -8,8 +8,6 @@ env/
 __cache__/
 *.pyc
 *.pyo
-*pyd
-.pytest_cache/
 
 
 #Data files to large
@@ -18,6 +16,19 @@ data/quarentine/
 data/processed/
 data/archived/
 
+
 #logs
 logs/
+*.log
+
+
+#IDE files
+.vscode
+.idea/
+
+
+#test cache 
+.pytest_cache/
+.coverage
+
 
