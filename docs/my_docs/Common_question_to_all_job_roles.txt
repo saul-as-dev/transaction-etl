@@ -1,0 +1,109 @@
+Taking ideas:
+
+
+=============================================================================================================================
+# Action plan
+## week one:Working pipeline(even if basic):
+- Reads CSV
+- Converts types
+- Validates critical rules (total_amount match)
+- Outputs to CSV
+
+## week two:add robustness:
+- Error handeling
+- Converts types
+- Validates critical rules (total_amount match)
+
+## week three:Working pipeline(even if basic):
+- Metrics Collection
+- Basic alerts
+
+## week four:Working pipeline(even if basic):
+- Parquet Output
+- Performance tuning
+- Documentiation
+
+===========================================================================================}
+===========================================================================================}
+#Common questions to ask in the first mitting
+
+# DS Project Manager:Done
+ask:
+What this pipeline business suports. 
+Where can a have a look about the busines rules or know about the busines for this pipeline-
+to have a better idea about the data i am working with. (not inmediate response)
+Speak about you tell my what is your idea why do you whant that data for.
+Any question about me if i know something you want me to know about busines i will like to. 
+
+
+# DS Data Product Owner: Going
+ask:
+How accurate needs the data be.
+Any agregation rule you whant for the board so you can make the best desitions.
+What is the dead line for this pipeline until deploiment.
+What is SATs of that pipeline, are you going to deside base on the volume, aspect or base on the data source owner. 
+
+===========================================================================================
+
+# DS Lead Data Engineer
+Do we have any pipeline for reusable fuctions.
+How shold we store the bad data to [pass it or store them in a temp_file for analysys] so we can make a desition or integration from
+others sources latter. 
+Any known existing problem with the data source.
+How should i aproach to you with the data what are the metad data you are adapted to see to have a better idea about what to give you so you can make
+a better decisions about the structure
+
+I will keep asking on the process for now that.
+
+
+# DS Senior Data Engineer: Gooing
+(quik: i am new so at the beginig i think i will ask a lot about the team and how the leader want me to act or behave allways)
+Hi i will like to see what is the texh stack 
+Help in any case scenarion hope a reconstructive criteria and some feedback not only about the code but about my approach to any of the team.
+I am new is ther any way i can help you i dont code better but i have good ideas if is there something you will like to shere will make me hapy, so
+please talk with me i will also try to give you feed back about not code but since we are in a team i think comunnication is quey so i am here also 
+i will learn from your ideas.
+Wich part of the code should i focus on right now if i have others parners i dont want to interfer with external code.
+Can you give me the otherss menmver contact to speack with them to share ideas.
+How can i be productive as much as i can. 
+
+1. What is the team standard for:
+- The first extraction from [source-to-raw] should i use a shutil function or a batch quick extractions using python file handeling 
+- Should i document the first extraction to the archived folder for historysation
+- What about Error handelings, i get known by the PM we will store the transactions errors can you comfirm, iwill ask to the lead Data Manager
+About where will be stored.
+- Code organisation? (one script vs modules) -can you explain that i dont understand the core idea about this, do you mean every one
+working not in independents scripts but modules or blocks inside the code itself for the second option i think we will need ver good
+comunication with each other and friendly likes i will like to work with a team that i can talk about the job.
+
+2. For this especific pipeline:
+- Should i use PAth or os.path?
+- Chunk size recomendation for this data volume (11 columns)?
+- Do we have atesting framework i should use it.
+
+3. What should i read/watch before our next meeting?
+- Any existing pipelines I should study?
+- Any documentation you recomend?
+
+4. How do you profer to be asked questions?
+- Slack? Email? Quick call?
+- What times are you aviavle?
+
+
+
+I will keep asking on the process for now that.
+
+# Data Sources Owners:
+Where is data mother fucking data ,where is it good deam it: 
+I will friendly stole it form the database if you dont mind: 
+Do we have some bad data cuality:
+where i can get acess to the data and wich formats we are handeling.
+I need to give some feed back to the lead 
+What type of sources we have 
+
+I will keep asking on the process for now that.
+
+
+=====================================================================
+
+

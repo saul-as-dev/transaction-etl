@@ -1,0 +1,1001 @@
+transaction_id,date,timestamp,customer,product_name,category,quantity,unit_price,total_amount,region,is_valid
+1,2023-10-1698724800,2023-10-31T00:00:00,Henry Taylor,Mouse,Office Supplies,2,106.8,213.6,South,False
+2,2023-08-1691380800,2023-08-07T00:00:00,Frank Miller,Desk Lamp,Electronics,3,658.69,1976.07,South,False
+3,2023-09-1693540800,2023-09-01T00:00:00,Alice Johnson,Webcam,Office Supplies,3,555.07,1665.21,West,False
+4,2023-08-1691726400,2023-08-11T00:00:00,Grace Lee,Laptop,Accesories,3,599.91,1799.73,North,True
+5,2023-06-1686196800,2023-06-08T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,2,529.76,1059.52,Central,True
+6,2023-07-1688356800,2023-07-03T00:00:00,Henry Taylor,Desk Lamp,Electronics,3,423.4,1270.2,East,False
+7,2023-11-1700197200,2023-11-17T00:00:00,Henry Taylor,USB-C Cable,Accesories,4,314.36,1257.44,East,True
+8,2023-01-1674190800,2023-01-20T00:00:00,Grace Lee,Webcam,Accesories,2,32.18,64.36,Central,True
+9,2023-09-1694923200,2023-09-17T00:00:00,Grace Lee,Laptop,Accesories,3,453.31,1359.93,North,False
+10,2023-11-1699246800,2023-11-06T00:00:00,Henry Taylor,Headpahens,Office Supplies,3,290.96,872.88,Central,True
+11,2023-08-1690862400,2023-08-01T00:00:00,Bob Smith,Laptop,Accesories,5,343.09,1715.45,Central,False
+12,2023-05-1683000000,2023-05-02T00:00:00,Frank Miller,Headpahens,Office Supplies,1,994.25,994.25,East,True
+13,2023-09-1695268800,2023-09-21T00:00:00,Henry Taylor,Monitor,Office Supplies,5,399.39,1996.95,East,True
+14,2023-03-1678939200,2023-03-16T00:00:00,Grace Lee,USB-C Cable,Electronics,4,438.3,1753.2,East,False
+15,2023-05-1684296000,2023-05-17T00:00:00,Grace Lee,Mouse,Electronics,1,942.2,942.2,North,False
+16,2023-10-1696910400,2023-10-10T00:00:00,Henry Taylor,Keyborad,Electronics,2,771.71,1543.42,North,True
+17,2023-07-1690603200,2023-07-29T00:00:00,Bob Smith,PenSet,Electronics,3,912.01,2736.03,North,True
+18,2023-10-1696392000,2023-10-04T00:00:00,Frank Miller,Laptop,Electronics,4,354.04,1416.16,North,True
+19,2023-08-1692763200,2023-08-23T00:00:00,Carol Davis,Mouse,Electronics,1,811.18,811.18,Central,False
+20,2023-03-1680148800,2023-03-30T00:00:00,Frank Miller,Laptop,Electronics,4,737.98,2951.92,South,True
+21,2023-12-1702875600,2023-12-18T00:00:00,Frank Miller,Webcam,Office Supplies,1,734.93,734.93,North,True
+22,2023-02-1675746000,2023-02-07T00:00:00,Henry Taylor,Keyborad,Accesories,3,639.28,1917.84,North,False
+23,2023-05-1683864000,2023-05-12T00:00:00,Carol Davis,Laptop,Electronics,2,642.59,1285.18,North,True
+24,2023-03-1680148800,2023-03-30T00:00:00,Alice Johnson,USB-C Cable,Accesories,1,406.21,406.21,South,True
+25,2023-06-1685851200,2023-06-04T00:00:00,Bob Smith,Notebook,Electronics,5,604.79,3023.95,Central,True
+26,2023-07-1690603200,2023-07-29T00:00:00,Alice Johnson,Mouse,Accesories,5,625.85,3129.25,North,False
+27,2023-10-1697947200,2023-10-22T00:00:00,Bob Smith,Keyborad,Office Supplies,3,501.12,1503.36,East,False
+28,2023-04-1680580800,2023-04-04T00:00:00,Alice Johnson,Headpahens,Office Supplies,3,114.62,343.86,South,True
+29,2023-12-1703912400,2023-12-30T00:00:00,Alice Johnson,Mouse,Electronics,4,677.62,2710.48,North,True
+30,2023-11-1700456400,2023-11-20T00:00:00,Grace Lee,PenSet,Office Supplies,1,757.09,757.09,West,False
+31,2023-10-1696305600,2023-10-03T00:00:00,Bob Smith,Webcam,Accesories,2,841.71,1683.42,East,True
+32,2023-04-1680494400,2023-04-03T00:00:00,Bob Smith,Notebook,Accesories,1,160.75,160.75,South,True
+33,2023-09-1695182400,2023-09-20T00:00:00,Henry Taylor,PenSet,Office Supplies,2,256.62,513.24,North,False
+34,2023-04-1680494400,2023-04-03T00:00:00,Carol Davis,Notebook,Office Supplies,3,151.17,453.51,West,True
+35,2023-10-1696392000,2023-10-04T00:00:00,Frank Miller,Desk Lamp,Office Supplies,3,54.14,162.42,East,False
+36,2023-04-1681012800,2023-04-09T00:00:00,Bob Smith,Keyborad,Accesories,3,863.54,2590.62,South,False
+37,2023-06-1687233600,2023-06-20T00:00:00,Grace Lee,PenSet,Electronics,2,612.9,1225.8,East,False
+38,2023-07-1690171200,2023-07-24T00:00:00,Alice Johnson,Webcam,Accesories,2,565.85,1131.7,Central,True
+39,2023-10-1697342400,2023-10-15T00:00:00,Carol Davis,USB-C Cable,Electronics,3,549.39,1648.17,South,False
+40,2023-03-1678680000,2023-03-13T00:00:00,Frank Miller,Webcam,Accesories,4,286.64,1146.56,South,True
+41,2023-01-1673499600,2023-01-12T00:00:00,Grace Lee,Keyborad,Office Supplies,2,855.68,1711.36,West,False
+42,2023-10-1696824000,2023-10-09T00:00:00,Carol Davis,Keyborad,Office Supplies,2,947.36,1894.72,South,True
+43,2023-12-1703739600,2023-12-28T00:00:00,Grace Lee,PenSet,Accesories,5,648.39,3241.95,East,False
+44,2023-05-1683259200,2023-05-05T00:00:00,Frank Miller,Monitor,Electronics,1,303.44,303.44,North,False
+45,2023-08-1692331200,2023-08-18T00:00:00,Bob Smith,Laptop,Office Supplies,2,551.79,1103.58,East,False
+46,2023-06-1687233600,2023-06-20T00:00:00,Henry Taylor,Desk Lamp,Electronics,3,19.29,57.87,West,False
+47,2023-01-1674709200,2023-01-26T00:00:00,Alice Johnson,Notebook,Office Supplies,3,667.61,2002.83,Central,True
+48,2023-06-1685764800,2023-06-03T00:00:00,Grace Lee,Desk Lamp,Electronics,3,410.84,1232.52,East,True
+49,2023-06-1687579200,2023-06-24T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,5,821.6,4108.0,East,True
+50,2023-12-1703998800,2023-12-31T00:00:00,Bob Smith,Monitor,Office Supplies,3,241.69,725.07,South,True
+51,2023-10-1698638400,2023-10-30T00:00:00,Bob Smith,Keyborad,Electronics,3,586.22,1758.66,Central,False
+52,2023-02-1675486800,2023-02-04T00:00:00,David BrownEva Wilson,Mouse,Accesories,5,871.7,4358.5,East,True
+53,2023-07-1690171200,2023-07-24T00:00:00,Bob Smith,Webcam,Office Supplies,1,393.88,393.88,North,False
+54,2023-01-1674190800,2023-01-20T00:00:00,Bob Smith,Keyborad,Office Supplies,2,257.21,514.42,Central,False
+55,2023-05-1684123200,2023-05-15T00:00:00,Frank Miller,PenSet,Electronics,5,801.29,4006.45,Central,True
+56,2023-05-1683864000,2023-05-12T00:00:00,Henry Taylor,Desk Lamp,Accesories,3,759.53,2278.59,South,True
+57,2023-07-1690689600,2023-07-30T00:00:00,Bob Smith,Mouse,Electronics,5,47.67,238.35,North,True
+58,2023-12-1703998800,2023-12-31T00:00:00,Alice Johnson,Monitor,Office Supplies,3,181.46,544.38,West,False
+59,2023-07-1689480000,2023-07-16T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,3,971.09,2913.27,South,False
+60,2023-12-1703653200,2023-12-27T00:00:00,Bob Smith,Monitor,Office Supplies,5,595.27,2976.35,South,False
+61,2023-05-1684123200,2023-05-15T00:00:00,Alice Johnson,USB-C Cable,Accesories,2,117.85,235.7,Central,False
+62,2023-04-1681444800,2023-04-14T00:00:00,Grace Lee,Desk Lamp,Office Supplies,3,29.17,87.51,West,False
+63,2023-03-1677992400,2023-03-05T00:00:00,Henry Taylor,Webcam,Electronics,3,40.25,120.75,South,False
+64,2023-05-1684814400,2023-05-23T00:00:00,Alice Johnson,USB-C Cable,Electronics,1,330.74,330.74,West,True
+65,2023-03-1678251600,2023-03-08T00:00:00,Grace Lee,Webcam,Accesories,5,324.75,1623.75,North,False
+66,2023-09-1694404800,2023-09-11T00:00:00,Bob Smith,Notebook,Office Supplies,2,835.07,1670.14,Central,False
+67,2023-07-1689307200,2023-07-14T00:00:00,Grace Lee,PenSet,Electronics,2,465.42,930.84,North,True
+68,2023-07-1690171200,2023-07-24T00:00:00,Carol Davis,Desk Lamp,Electronics,5,22.39,111.95,West,True
+69,2023-07-1690084800,2023-07-23T00:00:00,Henry Taylor,Notebook,Accesories,4,407.32,1629.28,Central,True
+70,2023-02-1676955600,2023-02-21T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,2,547.06,1094.12,West,False
+71,2023-08-1693281600,2023-08-29T00:00:00,Carol Davis,Desk Lamp,Electronics,2,24.02,48.04,South,True
+72,2023-03-1677992400,2023-03-05T00:00:00,Grace Lee,Monitor,Electronics,4,91.34,365.36,West,True
+73,2023-05-1683432000,2023-05-07T00:00:00,Carol Davis,Headpahens,Accesories,3,532.2,1596.6,Central,True
+74,2023-12-1703221200,2023-12-22T00:00:00,Frank Miller,Monitor,Electronics,2,674.88,1349.76,Central,True
+75,2023-12-1702270800,2023-12-11T00:00:00,Bob Smith,PenSet,Accesories,1,268.33,268.33,South,False
+76,2023-07-1688184000,2023-07-01T00:00:00,Alice Johnson,PenSet,Accesories,2,74.96,149.92,East,False
+77,2023-03-1678680000,2023-03-13T00:00:00,Bob Smith,Mouse,Electronics,5,881.48,4407.4,Central,True
+78,2023-11-1699506000,2023-11-09T00:00:00,Henry Taylor,Monitor,Electronics,4,855.26,3421.04,East,False
+79,2023-04-1682222400,2023-04-23T00:00:00,Alice Johnson,Webcam,Electronics,4,895.24,3580.96,South,True
+80,2023-12-1703739600,2023-12-28T00:00:00,David BrownEva Wilson,Keyborad,Electronics,4,858.04,3432.16,East,True
+81,2023-07-1689393600,2023-07-15T00:00:00,David BrownEva Wilson,Keyborad,Office Supplies,5,308.92,1544.6,South,False
+82,2023-01-1673931600,2023-01-17T00:00:00,Bob Smith,Webcam,Accesories,5,796.98,3984.9,West,True
+83,2023-06-1687752000,2023-06-26T00:00:00,Alice Johnson,PenSet,Office Supplies,2,309.05,618.1,East,False
+84,2023-10-1696737600,2023-10-08T00:00:00,David BrownEva Wilson,USB-C Cable,Electronics,3,339.83,1019.49,North,False
+85,2023-10-1697428800,2023-10-16T00:00:00,Carol Davis,USB-C Cable,Accesories,1,634.26,634.26,West,False
+86,2023-12-1703739600,2023-12-28T00:00:00,Grace Lee,Monitor,Electronics,2,616.14,1232.28,West,False
+87,2023-05-1685073600,2023-05-26T00:00:00,David BrownEva Wilson,Headpahens,Accesories,2,929.48,1858.96,West,True
+88,2023-03-1678424400,2023-03-10T00:00:00,Henry Taylor,Mouse,Electronics,2,947.2,1894.4,Central,True
+89,2023-10-1696651200,2023-10-07T00:00:00,Henry Taylor,Headpahens,Accesories,5,166.08,830.4,Central,True
+90,2023-06-1686369600,2023-06-10T00:00:00,Frank Miller,USB-C Cable,Accesories,4,718.01,2872.04,Central,False
+91,2023-04-1680926400,2023-04-08T00:00:00,Grace Lee,Headpahens,Electronics,1,255.78,255.78,Central,False
+92,2023-03-1680235200,2023-03-31T00:00:00,Carol Davis,USB-C Cable,Accesories,2,175.18,350.36,Central,True
+93,2023-09-1695009600,2023-09-18T00:00:00,Grace Lee,Mouse,Accesories,5,978.76,4893.8,North,True
+94,2023-08-1692158400,2023-08-16T00:00:00,Carol Davis,Desk Lamp,Accesories,1,75.2,75.2,South,False
+95,2023-12-1702962000,2023-12-19T00:00:00,Alice Johnson,Monitor,Electronics,5,477.07,2385.35,West,True
+96,2023-04-1681272000,2023-04-12T00:00:00,Frank Miller,Laptop,Office Supplies,1,857.27,857.27,Central,False
+97,2023-11-1699419600,2023-11-08T00:00:00,David BrownEva Wilson,Notebook,Electronics,2,344.15,688.3,South,False
+98,2023-05-1683950400,2023-05-13T00:00:00,Henry Taylor,Webcam,Office Supplies,5,353.79,1768.95,East,True
+99,2023-04-1682136000,2023-04-22T00:00:00,Alice Johnson,Mouse,Electronics,4,206.2,824.8,North,False
+100,2023-06-1687406400,2023-06-22T00:00:00,Bob Smith,Desk Lamp,Accesories,1,147.0,147.0,West,False
+101,2023-08-1691985600,2023-08-14T00:00:00,Frank Miller,Webcam,Accesories,5,763.66,3818.3,North,False
+102,2023-06-1686283200,2023-06-09T00:00:00,Frank Miller,Monitor,Office Supplies,1,307.64,307.64,West,False
+103,2023-09-1695873600,2023-09-28T00:00:00,Bob Smith,Laptop,Office Supplies,5,523.85,2619.25,West,True
+104,2023-09-1695268800,2023-09-21T00:00:00,Grace Lee,Keyborad,Electronics,5,271.71,1358.55,South,True
+105,2023-04-1680580800,2023-04-04T00:00:00,Alice Johnson,Headpahens,Electronics,1,959.09,959.09,North,True
+106,2023-03-1679803200,2023-03-26T00:00:00,Frank Miller,Notebook,Electronics,2,873.25,1746.5,North,True
+107,2023-06-1687060800,2023-06-18T00:00:00,Bob Smith,Desk Lamp,Accesories,3,706.56,2119.68,Central,True
+108,2023-02-1677214800,2023-02-24T00:00:00,Frank Miller,Desk Lamp,Electronics,1,412.47,412.47,South,False
+109,2023-04-1681617600,2023-04-16T00:00:00,Alice Johnson,Laptop,Accesories,1,827.22,827.22,East,False
+110,2023-12-1703394000,2023-12-24T00:00:00,Grace Lee,Keyborad,Accesories,1,924.66,924.66,North,False
+111,2023-10-1697169600,2023-10-13T00:00:00,Alice Johnson,PenSet,Office Supplies,5,38.84,194.2,Central,False
+112,2023-10-1696305600,2023-10-03T00:00:00,Alice Johnson,USB-C Cable,Electronics,1,465.82,465.82,South,True
+113,2023-06-1686715200,2023-06-14T00:00:00,Alice Johnson,Webcam,Office Supplies,2,252.69,505.38,East,False
+114,2023-12-1703739600,2023-12-28T00:00:00,Carol Davis,Laptop,Electronics,1,935.05,935.05,South,True
+115,2023-06-1686888000,2023-06-16T00:00:00,Alice Johnson,Keyborad,Electronics,2,210.86,421.72,South,True
+116,2023-02-1676178000,2023-02-12T00:00:00,Alice Johnson,Notebook,Electronics,1,191.83,191.83,East,False
+117,2023-12-1702098000,2023-12-09T00:00:00,Henry Taylor,USB-C Cable,Accesories,4,342.67,1370.68,South,False
+118,2023-01-1674882000,2023-01-28T00:00:00,Carol Davis,Webcam,Accesories,4,358.29,1433.16,North,False
+119,2023-06-1686801600,2023-06-15T00:00:00,Carol Davis,Desk Lamp,Accesories,3,931.23,2793.69,North,False
+120,2023-11-1699156800,2023-11-05T00:00:00,Henry Taylor,Webcam,Office Supplies,4,315.87,1263.48,North,False
+121,2023-12-1701752400,2023-12-05T00:00:00,Grace Lee,Headpahens,Office Supplies,4,405.09,1620.36,Central,True
+122,2023-04-1682395200,2023-04-25T00:00:00,Alice Johnson,Webcam,Office Supplies,3,127.56,382.68,Central,False
+123,2023-01-1674363600,2023-01-22T00:00:00,Carol Davis,Mouse,Electronics,3,480.52,1441.56,South,True
+124,2023-11-1699506000,2023-11-09T00:00:00,Carol Davis,Webcam,Accesories,5,560.15,2800.75,Central,False
+125,2023-10-1698724800,2023-10-31T00:00:00,Alice Johnson,Monitor,Electronics,4,276.8,1107.2,North,True
+126,2023-10-1697169600,2023-10-13T00:00:00,Bob Smith,Mouse,Accesories,1,684.43,684.43,North,True
+127,2023-02-1677128400,2023-02-23T00:00:00,Henry Taylor,Headpahens,Electronics,4,749.08,2996.32,East,True
+128,2023-03-1678597200,2023-03-12T00:00:00,Henry Taylor,PenSet,Electronics,3,261.19,783.57,North,False
+129,2023-04-1681617600,2023-04-16T00:00:00,Frank Miller,Webcam,Electronics,3,166.26,498.78,South,False
+130,2023-01-1673154000,2023-01-08T00:00:00,Bob Smith,Webcam,Electronics,4,957.07,3828.28,West,False
+131,2023-10-1696824000,2023-10-09T00:00:00,Frank Miller,Desk Lamp,Office Supplies,4,550.6,2202.4,North,True
+132,2023-05-1683259200,2023-05-05T00:00:00,Frank Miller,Headpahens,Accesories,4,60.18,240.72,Central,False
+133,2023-09-1693713600,2023-09-03T00:00:00,Alice Johnson,Headpahens,Electronics,4,322.43,1289.72,Central,True
+134,2023-04-1680926400,2023-04-08T00:00:00,Frank Miller,Keyborad,Accesories,4,125.05,500.2,Central,False
+135,2023-09-1695787200,2023-09-27T00:00:00,Bob Smith,Desk Lamp,Office Supplies,1,334.93,334.93,West,True
+136,2023-06-1686628800,2023-06-13T00:00:00,Alice Johnson,PenSet,Accesories,5,208.74,1043.7,Central,True
+137,2023-08-1691640000,2023-08-10T00:00:00,Frank Miller,USB-C Cable,Electronics,1,250.73,250.73,North,True
+138,2023-05-1684209600,2023-05-16T00:00:00,Henry Taylor,Desk Lamp,Accesories,2,382.76,765.52,South,True
+139,2023-12-1703826000,2023-12-29T00:00:00,Grace Lee,Notebook,Office Supplies,1,714.92,714.92,South,True
+140,2023-11-1701234000,2023-11-29T00:00:00,Bob Smith,Webcam,Office Supplies,1,535.79,535.79,Central,True
+141,2023-08-1691899200,2023-08-13T00:00:00,Alice Johnson,Mouse,Office Supplies,2,287.63,575.26,South,True
+142,2023-01-1674450000,2023-01-23T00:00:00,Carol Davis,Headpahens,Office Supplies,2,652.53,1305.06,Central,True
+143,2023-07-1690171200,2023-07-24T00:00:00,Bob Smith,Mouse,Electronics,1,674.1,674.1,West,True
+144,2023-07-1690344000,2023-07-26T00:00:00,Alice Johnson,Notebook,Office Supplies,1,409.55,409.55,West,False
+145,2023-08-1691899200,2023-08-13T00:00:00,Frank Miller,PenSet,Accesories,4,744.77,2979.08,West,True
+146,2023-04-1682395200,2023-04-25T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,5,263.34,1316.7,Central,False
+147,2023-02-1676437200,2023-02-15T00:00:00,Grace Lee,Mouse,Office Supplies,4,455.19,1820.76,South,True
+148,2023-09-1693886400,2023-09-05T00:00:00,Grace Lee,Webcam,Accesories,1,343.37,343.37,East,False
+149,2023-06-1688011200,2023-06-29T00:00:00,Alice Johnson,Webcam,Electronics,5,468.95,2344.75,East,True
+150,2023-01-1674536400,2023-01-24T00:00:00,David BrownEva Wilson,Webcam,Electronics,1,398.52,398.52,North,True
+151,2023-03-1679630400,2023-03-24T00:00:00,Grace Lee,Desk Lamp,Office Supplies,2,472.85,945.7,West,True
+152,2023-03-1678766400,2023-03-14T00:00:00,Carol Davis,Webcam,Office Supplies,1,800.99,800.99,South,True
+153,2023-05-1685419200,2023-05-30T00:00:00,Carol Davis,Monitor,Accesories,4,634.19,2536.76,South,False
+154,2023-02-1676523600,2023-02-16T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,5,93.46,467.3,West,False
+155,2023-03-1677819600,2023-03-03T00:00:00,Alice Johnson,Webcam,Office Supplies,5,115.37,576.85,East,True
+156,2023-08-1691985600,2023-08-14T00:00:00,Henry Taylor,Laptop,Office Supplies,3,557.25,1671.75,West,False
+157,2023-02-1676955600,2023-02-21T00:00:00,Henry Taylor,Desk Lamp,Accesories,3,438.35,1315.05,North,False
+158,2023-05-1684900800,2023-05-24T00:00:00,Henry Taylor,Notebook,Electronics,1,599.39,599.39,North,True
+159,2023-11-1700542800,2023-11-21T00:00:00,Carol Davis,Keyborad,Office Supplies,1,933.0,933.0,South,False
+160,2023-12-1703912400,2023-12-30T00:00:00,Carol Davis,Laptop,Accesories,1,665.93,665.93,Central,False
+161,2023-10-1697428800,2023-10-16T00:00:00,Carol Davis,Keyborad,Electronics,5,580.96,2904.8,North,False
+162,2023-04-1680494400,2023-04-03T00:00:00,David BrownEva Wilson,Notebook,Electronics,2,379.58,759.16,East,False
+163,2023-09-1693800000,2023-09-04T00:00:00,Frank Miller,USB-C Cable,Office Supplies,3,802.93,2408.79,South,True
+164,2023-01-1674709200,2023-01-26T00:00:00,Frank Miller,USB-C Cable,Electronics,3,193.79,581.37,East,True
+165,2023-02-1676350800,2023-02-14T00:00:00,Carol Davis,Mouse,Accesories,3,504.67,1514.01,North,False
+166,2023-08-1692590400,2023-08-21T00:00:00,Carol Davis,Laptop,Office Supplies,2,402.56,805.12,West,False
+167,2023-10-1697947200,2023-10-22T00:00:00,Bob Smith,Notebook,Electronics,5,904.99,4524.95,South,True
+168,2023-06-1686542400,2023-06-12T00:00:00,Alice Johnson,USB-C Cable,Office Supplies,5,432.33,2161.65,East,True
+169,2023-05-1684900800,2023-05-24T00:00:00,Alice Johnson,Laptop,Office Supplies,2,817.25,1634.5,West,True
+170,2023-12-1703912400,2023-12-30T00:00:00,Grace Lee,PenSet,Electronics,4,668.98,2675.92,Central,True
+171,2023-05-1683172800,2023-05-04T00:00:00,Grace Lee,USB-C Cable,Electronics,4,61.84,247.36,North,False
+172,2023-12-1701579600,2023-12-03T00:00:00,Henry Taylor,PenSet,Office Supplies,5,711.28,3556.4,North,False
+173,2023-06-1685937600,2023-06-05T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,5,142.07,710.35,Central,True
+174,2023-11-1699506000,2023-11-09T00:00:00,Grace Lee,Desk Lamp,Office Supplies,1,203.15,203.15,North,False
+175,2023-05-1683864000,2023-05-12T00:00:00,Carol Davis,Webcam,Office Supplies,2,69.25,138.5,West,True
+176,2023-06-1686801600,2023-06-15T00:00:00,Carol Davis,Monitor,Accesories,4,951.01,3804.04,West,False
+177,2023-01-1674363600,2023-01-22T00:00:00,Frank Miller,PenSet,Accesories,4,932.36,3729.44,West,False
+178,2023-09-1694836800,2023-09-16T00:00:00,Frank Miller,USB-C Cable,Office Supplies,1,259.78,259.78,North,False
+179,2023-10-1697169600,2023-10-13T00:00:00,Grace Lee,PenSet,Accesories,2,560.28,1120.56,East,True
+180,2023-10-1697947200,2023-10-22T00:00:00,Frank Miller,PenSet,Electronics,3,467.96,1403.88,East,False
+181,2023-10-1698206400,2023-10-25T00:00:00,Alice Johnson,Keyborad,Accesories,2,56.52,113.04,North,True
+182,2023-02-1677387600,2023-02-26T00:00:00,Grace Lee,USB-C Cable,Electronics,4,32.94,131.76,West,False
+183,2023-11-1700888400,2023-11-25T00:00:00,Henry Taylor,Webcam,Electronics,4,489.35,1957.4,South,True
+184,2023-08-1691812800,2023-08-12T00:00:00,Carol Davis,Desk Lamp,Accesories,3,380.36,1141.08,North,True
+185,2023-03-1677733200,2023-03-02T00:00:00,David BrownEva Wilson,PenSet,Accesories,3,154.38,463.14,South,False
+186,2023-07-1688961600,2023-07-10T00:00:00,Bob Smith,Monitor,Accesories,2,833.57,1667.14,East,False
+187,2023-02-1675746000,2023-02-07T00:00:00,Henry Taylor,PenSet,Accesories,2,401.7,803.4,West,False
+188,2023-03-1679976000,2023-03-28T00:00:00,Carol Davis,Webcam,Electronics,1,258.25,258.25,North,False
+189,2023-04-1681790400,2023-04-18T00:00:00,Alice Johnson,Notebook,Electronics,1,812.64,812.64,West,True
+190,2023-03-1677819600,2023-03-03T00:00:00,Carol Davis,Mouse,Office Supplies,1,551.11,551.11,South,False
+191,2023-11-1699419600,2023-11-08T00:00:00,Carol Davis,Notebook,Electronics,1,763.14,763.14,West,True
+192,2023-04-1681358400,2023-04-13T00:00:00,David BrownEva Wilson,USB-C Cable,Electronics,4,763.51,3054.04,West,False
+193,2023-02-1675746000,2023-02-07T00:00:00,Carol Davis,PenSet,Office Supplies,4,800.61,3202.44,North,True
+194,2023-10-1696824000,2023-10-09T00:00:00,Frank Miller,Notebook,Accesories,4,44.43,177.72,South,False
+195,2023-09-1695009600,2023-09-18T00:00:00,Bob Smith,Mouse,Office Supplies,5,993.53,4967.65,East,True
+196,2023-03-1679716800,2023-03-25T00:00:00,Grace Lee,Headpahens,Accesories,5,841.91,4209.55,East,True
+197,2023-05-1684036800,2023-05-14T00:00:00,Carol Davis,USB-C Cable,Electronics,3,733.96,2201.88,West,True
+198,2023-11-1700715600,2023-11-23T00:00:00,Bob Smith,Monitor,Accesories,3,211.55,634.65,East,True
+199,2023-10-1696305600,2023-10-03T00:00:00,Bob Smith,Notebook,Electronics,5,181.72,908.6,East,True
+200,2023-09-1696046400,2023-09-30T00:00:00,Alice Johnson,PenSet,Accesories,4,27.64,110.56,Central,True
+201,2023-02-1677214800,2023-02-24T00:00:00,Grace Lee,Webcam,Accesories,5,940.77,4703.85,Central,True
+202,2023-03-1677819600,2023-03-03T00:00:00,Grace Lee,Mouse,Office Supplies,3,408.21,1224.63,West,False
+203,2023-10-1696305600,2023-10-03T00:00:00,Alice Johnson,Laptop,Electronics,3,504.09,1512.27,East,True
+204,2023-06-1688011200,2023-06-29T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,2,184.36,368.72,Central,False
+205,2023-03-1679889600,2023-03-27T00:00:00,Henry Taylor,Headpahens,Office Supplies,2,47.96,95.92,East,True
+206,2023-04-1681272000,2023-04-12T00:00:00,Henry Taylor,Desk Lamp,Electronics,1,491.57,491.57,Central,False
+207,2023-06-1685592000,2023-06-01T00:00:00,Frank Miller,Headpahens,Office Supplies,1,883.66,883.66,West,False
+208,2023-10-1696219200,2023-10-02T00:00:00,Henry Taylor,Monitor,Electronics,4,355.21,1420.84,East,False
+209,2023-06-1687924800,2023-06-28T00:00:00,David BrownEva Wilson,Keyborad,Electronics,4,909.18,3636.72,South,False
+210,2023-07-1690344000,2023-07-26T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,2,580.15,1160.3,Central,True
+211,2023-07-1688529600,2023-07-05T00:00:00,Grace Lee,Monitor,Accesories,4,476.57,1906.28,North,False
+212,2023-05-1684641600,2023-05-21T00:00:00,Frank Miller,Desk Lamp,Electronics,3,949.55,2848.65,East,False
+213,2023-09-1693972800,2023-09-06T00:00:00,Alice Johnson,PenSet,Accesories,2,236.26,472.52,West,True
+214,2023-06-1687924800,2023-06-28T00:00:00,Grace Lee,Headpahens,Electronics,1,355.66,355.66,West,False
+215,2023-11-1699592400,2023-11-10T00:00:00,Frank Miller,Mouse,Accesories,4,319.99,1279.96,Central,False
+216,2023-05-1683172800,2023-05-04T00:00:00,Bob Smith,Webcam,Accesories,3,522.93,1568.79,West,False
+217,2023-11-1700888400,2023-11-25T00:00:00,Frank Miller,Mouse,Office Supplies,5,800.47,4002.35,South,False
+218,2023-05-1683691200,2023-05-10T00:00:00,David BrownEva Wilson,Mouse,Accesories,3,565.33,1695.99,South,True
+219,2023-07-1689912000,2023-07-21T00:00:00,David BrownEva Wilson,Keyborad,Office Supplies,5,357.75,1788.75,Central,False
+220,2023-01-1674104400,2023-01-19T00:00:00,David BrownEva Wilson,Mouse,Electronics,2,800.01,1600.02,North,False
+221,2023-08-1693454400,2023-08-31T00:00:00,Henry Taylor,Keyborad,Electronics,2,286.62,573.24,South,True
+222,2023-09-1695960000,2023-09-29T00:00:00,Carol Davis,Headpahens,Accesories,3,888.15,2664.45,Central,True
+223,2023-03-1680235200,2023-03-31T00:00:00,Alice Johnson,PenSet,Electronics,3,617.75,1853.25,South,False
+224,2023-06-1685592000,2023-06-01T00:00:00,Grace Lee,Monitor,Office Supplies,4,981.57,3926.28,Central,True
+225,2023-09-1695700800,2023-09-26T00:00:00,Henry Taylor,Webcam,Electronics,4,854.61,3418.44,Central,True
+226,2023-04-1680580800,2023-04-04T00:00:00,Carol Davis,Headpahens,Electronics,4,91.55,366.2,East,False
+227,2023-05-1684900800,2023-05-24T00:00:00,David BrownEva Wilson,Monitor,Office Supplies,1,875.1,875.1,West,False
+228,2023-01-1672981200,2023-01-06T00:00:00,Bob Smith,Headpahens,Accesories,1,506.9,506.9,East,False
+229,2023-02-1677560400,2023-02-28T00:00:00,Grace Lee,Webcam,Office Supplies,1,685.63,685.63,East,True
+230,2023-12-1701579600,2023-12-03T00:00:00,Carol Davis,Mouse,Accesories,2,457.11,914.22,North,True
+231,2023-08-1691640000,2023-08-10T00:00:00,Henry Taylor,Notebook,Electronics,5,268.84,1344.2,East,True
+232,2023-05-1683345600,2023-05-06T00:00:00,Henry Taylor,Webcam,Electronics,3,294.21,882.63,North,True
+233,2023-01-1672808400,2023-01-04T00:00:00,Henry Taylor,PenSet,Office Supplies,1,471.43,471.43,Central,False
+234,2023-08-1692072000,2023-08-15T00:00:00,Henry Taylor,Monitor,Accesories,1,419.31,419.31,North,True
+235,2023-10-1698206400,2023-10-25T00:00:00,Frank Miller,Laptop,Electronics,4,992.54,3970.16,Central,True
+236,2023-12-1703998800,2023-12-31T00:00:00,Carol Davis,Monitor,Electronics,4,711.58,2846.32,Central,False
+237,2023-02-1675746000,2023-02-07T00:00:00,Frank Miller,Monitor,Electronics,2,47.64,95.28,East,False
+238,2023-03-1677733200,2023-03-02T00:00:00,Bob Smith,Monitor,Accesories,4,938.12,3752.48,West,True
+239,2023-03-1677906000,2023-03-04T00:00:00,Bob Smith,Desk Lamp,Office Supplies,4,22.12,88.48,North,True
+240,2023-04-1680580800,2023-04-04T00:00:00,Bob Smith,PenSet,Office Supplies,5,43.58,217.9,East,True
+241,2023-06-1686024000,2023-06-06T00:00:00,Bob Smith,Monitor,Electronics,1,593.15,593.15,West,False
+242,2023-03-1679457600,2023-03-22T00:00:00,Alice Johnson,Mouse,Electronics,3,419.7,1259.1,Central,False
+243,2023-01-1673413200,2023-01-11T00:00:00,David BrownEva Wilson,USB-C Cable,Office Supplies,2,89.76,179.52,Central,False
+244,2023-10-1698465600,2023-10-28T00:00:00,David BrownEva Wilson,Headpahens,Accesories,3,728.36,2185.08,South,True
+245,2023-02-1676523600,2023-02-16T00:00:00,Grace Lee,Laptop,Accesories,5,182.24,911.2,North,False
+246,2023-03-1679112000,2023-03-18T00:00:00,Carol Davis,Laptop,Accesories,3,796.44,2389.32,North,False
+247,2023-06-1686024000,2023-06-06T00:00:00,Alice Johnson,Notebook,Office Supplies,4,858.3,3433.2,West,True
+248,2023-09-1695182400,2023-09-20T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,5,659.75,3298.75,East,False
+249,2023-10-1697688000,2023-10-19T00:00:00,Henry Taylor,Webcam,Accesories,4,365.39,1461.56,Central,True
+250,2023-04-1681617600,2023-04-16T00:00:00,Frank Miller,USB-C Cable,Office Supplies,1,973.72,973.72,South,False
+251,2023-01-1672981200,2023-01-06T00:00:00,Bob Smith,Laptop,Office Supplies,1,811.37,811.37,East,False
+252,2023-06-1686110400,2023-06-07T00:00:00,Alice Johnson,Webcam,Office Supplies,4,822.96,3291.84,East,False
+253,2023-12-1702270800,2023-12-11T00:00:00,David BrownEva Wilson,Laptop,Accesories,1,870.5,870.5,East,True
+254,2023-08-1691899200,2023-08-13T00:00:00,Grace Lee,Webcam,Accesories,1,881.17,881.17,North,False
+255,2023-12-1703221200,2023-12-22T00:00:00,Bob Smith,Monitor,Electronics,2,862.46,1724.92,North,True
+256,2023-07-1688443200,2023-07-04T00:00:00,Carol Davis,USB-C Cable,Office Supplies,3,117.45,352.35,East,True
+257,2023-03-1680062400,2023-03-29T00:00:00,Carol Davis,USB-C Cable,Electronics,4,820.67,3282.68,Central,True
+258,2023-08-1691726400,2023-08-11T00:00:00,Carol Davis,Laptop,Office Supplies,2,927.33,1854.66,East,True
+259,2023-12-1702789200,2023-12-17T00:00:00,Henry Taylor,USB-C Cable,Office Supplies,5,394.21,1971.05,West,False
+260,2023-12-1702184400,2023-12-10T00:00:00,Frank Miller,USB-C Cable,Office Supplies,2,326.21,652.42,North,False
+261,2023-03-1679112000,2023-03-18T00:00:00,Frank Miller,Webcam,Electronics,4,462.08,1848.32,West,False
+262,2023-01-1673845200,2023-01-16T00:00:00,Henry Taylor,Webcam,Office Supplies,1,986.06,986.06,West,False
+263,2023-02-1677387600,2023-02-26T00:00:00,Bob Smith,Webcam,Electronics,1,836.21,836.21,North,True
+264,2023-08-1692244800,2023-08-17T00:00:00,David BrownEva Wilson,Notebook,Accesories,2,986.16,1972.32,West,False
+265,2023-05-1684036800,2023-05-14T00:00:00,Alice Johnson,Notebook,Accesories,2,694.22,1388.44,South,False
+266,2023-02-1675659600,2023-02-06T00:00:00,Carol Davis,PenSet,Accesories,5,531.76,2658.8,South,False
+267,2023-09-1694491200,2023-09-12T00:00:00,Henry Taylor,Keyborad,Electronics,4,376.23,1504.92,North,False
+268,2023-01-1673672400,2023-01-14T00:00:00,Henry Taylor,Desk Lamp,Accesories,4,585.54,2342.16,West,False
+269,2023-02-1676610000,2023-02-17T00:00:00,Bob Smith,PenSet,Electronics,1,566.02,566.02,North,True
+270,2023-12-1703048400,2023-12-20T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,2,852.57,1705.14,West,False
+271,2023-06-1687320000,2023-06-21T00:00:00,Henry Taylor,PenSet,Accesories,1,827.73,827.73,South,True
+272,2023-07-1689912000,2023-07-21T00:00:00,David BrownEva Wilson,Monitor,Office Supplies,3,895.12,2685.36,East,False
+273,2023-09-1695960000,2023-09-29T00:00:00,Alice Johnson,Webcam,Office Supplies,2,391.56,783.12,East,False
+274,2023-08-1692244800,2023-08-17T00:00:00,Frank Miller,PenSet,Office Supplies,2,627.51,1255.02,West,True
+275,2023-09-1695787200,2023-09-27T00:00:00,Grace Lee,Laptop,Accesories,2,939.02,1878.04,East,True
+276,2023-02-1675746000,2023-02-07T00:00:00,Henry Taylor,Mouse,Electronics,2,867.39,1734.78,South,False
+277,2023-09-1693886400,2023-09-05T00:00:00,Alice Johnson,Keyborad,Electronics,1,825.58,825.58,Central,False
+278,2023-11-1698897600,2023-11-02T00:00:00,Alice Johnson,USB-C Cable,Office Supplies,4,118.39,473.56,East,False
+279,2023-02-1675486800,2023-02-04T00:00:00,David BrownEva Wilson,Headpahens,Office Supplies,3,627.05,1881.15,West,True
+280,2023-11-1699156800,2023-11-05T00:00:00,Carol Davis,PenSet,Electronics,4,243.83,975.32,East,False
+281,2023-10-1697256000,2023-10-14T00:00:00,Carol Davis,Monitor,Accesories,4,684.97,2739.88,Central,True
+282,2023-09-1694750400,2023-09-15T00:00:00,David BrownEva Wilson,PenSet,Electronics,2,76.81,153.62,Central,False
+283,2023-10-1697774400,2023-10-20T00:00:00,Frank Miller,Keyborad,Office Supplies,3,720.74,2162.22,North,True
+284,2023-11-1699592400,2023-11-10T00:00:00,Grace Lee,Mouse,Accesories,4,33.06,132.24,West,True
+285,2023-04-1682222400,2023-04-23T00:00:00,Bob Smith,Desk Lamp,Accesories,5,364.13,1820.65,East,False
+286,2023-03-1679198400,2023-03-19T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,4,769.9,3079.6,South,True
+287,2023-01-1674882000,2023-01-28T00:00:00,Frank Miller,Webcam,Accesories,3,218.0,654.0,West,True
+288,2023-09-1693886400,2023-09-05T00:00:00,Frank Miller,USB-C Cable,Office Supplies,3,426.61,1279.83,East,True
+289,2023-07-1688270400,2023-07-02T00:00:00,Henry Taylor,Webcam,Accesories,4,104.17,416.68,East,True
+290,2023-11-1699938000,2023-11-14T00:00:00,Carol Davis,USB-C Cable,Electronics,3,155.7,467.1,East,True
+291,2023-09-1694664000,2023-09-14T00:00:00,Frank Miller,Notebook,Accesories,2,264.02,528.04,Central,False
+292,2023-07-1690603200,2023-07-29T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,3,80.09,240.27,East,True
+293,2023-09-1695009600,2023-09-18T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,4,678.77,2715.08,West,False
+294,2023-06-1685851200,2023-06-04T00:00:00,Grace Lee,USB-C Cable,Office Supplies,4,649.94,2599.76,East,True
+295,2023-04-1681963200,2023-04-20T00:00:00,Henry Taylor,USB-C Cable,Accesories,2,510.96,1021.92,East,False
+296,2023-03-1677992400,2023-03-05T00:00:00,Henry Taylor,Headpahens,Office Supplies,2,193.89,387.78,West,True
+297,2023-07-1689220800,2023-07-13T00:00:00,David BrownEva Wilson,Keyborad,Accesories,4,48.26,193.04,North,True
+298,2023-03-1678939200,2023-03-16T00:00:00,David BrownEva Wilson,Headpahens,Accesories,3,101.26,303.78,West,True
+299,2023-12-1702702800,2023-12-16T00:00:00,Alice Johnson,Notebook,Accesories,3,351.19,1053.57,East,True
+300,2024-01-1704085200,2024-01-01T00:00:00,Alice Johnson,Headpahens,Office Supplies,2,373.52,747.04,East,True
+301,2023-02-1676696400,2023-02-18T00:00:00,Frank Miller,Keyborad,Accesories,4,341.95,1367.8,North,False
+302,2023-05-1684987200,2023-05-25T00:00:00,Frank Miller,Desk Lamp,Electronics,1,667.5,667.5,North,True
+303,2023-10-1697342400,2023-10-15T00:00:00,Carol Davis,Monitor,Electronics,5,927.7,4638.5,West,False
+304,2023-12-1703394000,2023-12-24T00:00:00,Frank Miller,Notebook,Electronics,2,629.1,1258.2,North,False
+305,2023-11-1699678800,2023-11-11T00:00:00,Alice Johnson,Notebook,Office Supplies,4,289.52,1158.08,South,True
+306,2023-08-1692504000,2023-08-20T00:00:00,Carol Davis,Notebook,Office Supplies,3,797.16,2391.48,South,False
+307,2023-10-1697774400,2023-10-20T00:00:00,Carol Davis,Desk Lamp,Accesories,3,434.56,1303.68,Central,False
+308,2023-07-1688702400,2023-07-07T00:00:00,Bob Smith,Monitor,Electronics,3,241.12,723.36,East,False
+309,2023-08-1692331200,2023-08-18T00:00:00,Carol Davis,Webcam,Electronics,5,650.72,3253.6,South,True
+310,2023-02-1677214800,2023-02-24T00:00:00,David BrownEva Wilson,Monitor,Office Supplies,1,567.96,567.96,West,True
+311,2023-12-1702011600,2023-12-08T00:00:00,Frank Miller,Webcam,Accesories,3,626.49,1879.47,South,False
+312,2024-01-1704085200,2024-01-01T00:00:00,David BrownEva Wilson,Webcam,Accesories,5,221.27,1106.35,East,True
+313,2023-12-1703134800,2023-12-21T00:00:00,Carol Davis,Laptop,Office Supplies,5,162.35,811.75,West,False
+314,2023-12-1701752400,2023-12-05T00:00:00,Grace Lee,PenSet,Accesories,5,178.67,893.35,East,True
+315,2023-06-1686024000,2023-06-06T00:00:00,Grace Lee,Desk Lamp,Office Supplies,2,66.44,132.88,North,False
+316,2023-01-1672635600,2023-01-02T00:00:00,Frank Miller,PenSet,Accesories,1,507.54,507.54,East,False
+317,2023-11-1701147600,2023-11-28T00:00:00,Alice Johnson,PenSet,Accesories,2,487.73,975.46,West,True
+318,2023-05-1683086400,2023-05-03T00:00:00,Alice Johnson,USB-C Cable,Electronics,4,38.81,155.24,West,False
+319,2023-10-1696392000,2023-10-04T00:00:00,Henry Taylor,Headpahens,Accesories,2,316.4,632.8,West,False
+320,2023-06-1688097600,2023-06-30T00:00:00,Grace Lee,Monitor,Electronics,5,317.34,1586.7,Central,False
+321,2023-05-1684728000,2023-05-22T00:00:00,Grace Lee,Laptop,Office Supplies,5,835.43,4177.15,North,False
+322,2023-05-1683864000,2023-05-12T00:00:00,Henry Taylor,Notebook,Accesories,1,400.92,400.92,Central,False
+323,2023-03-1678078800,2023-03-06T00:00:00,Carol Davis,Laptop,Accesories,2,156.9,313.8,East,False
+324,2023-07-1688961600,2023-07-10T00:00:00,Grace Lee,Webcam,Electronics,3,563.6,1690.8,West,True
+325,2023-02-1675746000,2023-02-07T00:00:00,Frank Miller,Notebook,Office Supplies,4,76.08,304.32,East,False
+326,2023-03-1680148800,2023-03-30T00:00:00,Henry Taylor,Mouse,Electronics,1,175.47,175.47,North,True
+327,2023-12-1701925200,2023-12-07T00:00:00,Henry Taylor,Monitor,Electronics,5,465.83,2329.15,West,False
+328,2023-02-1676005200,2023-02-10T00:00:00,Carol Davis,Headpahens,Electronics,4,311.03,1244.12,North,False
+329,2023-02-1675746000,2023-02-07T00:00:00,Bob Smith,Webcam,Office Supplies,4,95.25,381.0,South,True
+330,2023-02-1677214800,2023-02-24T00:00:00,Alice Johnson,Notebook,Accesories,3,889.68,2669.04,East,False
+331,2023-03-1678680000,2023-03-13T00:00:00,David BrownEva Wilson,Laptop,Office Supplies,3,806.16,2418.48,East,True
+332,2023-02-1675746000,2023-02-07T00:00:00,Grace Lee,Monitor,Accesories,1,36.88,36.88,West,False
+333,2023-10-1698638400,2023-10-30T00:00:00,Alice Johnson,Monitor,Accesories,3,318.17,954.51,West,False
+334,2023-02-1677387600,2023-02-26T00:00:00,David BrownEva Wilson,USB-C Cable,Electronics,3,390.42,1171.26,South,True
+335,2023-01-1674536400,2023-01-24T00:00:00,Grace Lee,Monitor,Office Supplies,5,804.13,4020.65,North,True
+336,2023-11-1700802000,2023-11-24T00:00:00,Carol Davis,USB-C Cable,Accesories,3,14.16,42.48,East,False
+337,2023-07-1689566400,2023-07-17T00:00:00,Grace Lee,Desk Lamp,Office Supplies,4,536.44,2145.76,East,True
+338,2023-02-1675314000,2023-02-02T00:00:00,Alice Johnson,Headpahens,Office Supplies,5,145.11,725.55,East,True
+339,2023-03-1679371200,2023-03-21T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,2,804.36,1608.72,South,True
+340,2023-11-1700283600,2023-11-18T00:00:00,Bob Smith,Mouse,Office Supplies,4,84.5,338.0,South,True
+341,2023-10-1698206400,2023-10-25T00:00:00,Frank Miller,PenSet,Office Supplies,4,905.59,3622.36,North,True
+342,2023-11-1701320400,2023-11-30T00:00:00,Bob Smith,Notebook,Electronics,3,966.74,2900.22,North,True
+343,2023-06-1687233600,2023-06-20T00:00:00,David BrownEva Wilson,Mouse,Accesories,3,219.8,659.4,North,False
+344,2023-12-1703998800,2023-12-31T00:00:00,Carol Davis,Mouse,Accesories,3,724.07,2172.21,East,True
+345,2023-05-1683950400,2023-05-13T00:00:00,David BrownEva Wilson,Desk Lamp,Office Supplies,5,336.02,1680.1,Central,False
+346,2023-08-1692417600,2023-08-19T00:00:00,Alice Johnson,Keyborad,Accesories,4,253.42,1013.68,North,False
+347,2023-04-1681012800,2023-04-09T00:00:00,Carol Davis,Desk Lamp,Electronics,4,821.04,3284.16,East,True
+348,2023-11-1701320400,2023-11-30T00:00:00,Alice Johnson,Monitor,Accesories,3,921.5,2764.5,West,True
+349,2023-11-1700974800,2023-11-26T00:00:00,Alice Johnson,Notebook,Office Supplies,4,645.25,2581.0,South,False
+350,2023-05-1683345600,2023-05-06T00:00:00,Grace Lee,Notebook,Office Supplies,2,609.23,1218.46,West,False
+351,2023-07-1689480000,2023-07-16T00:00:00,Carol Davis,Monitor,Electronics,3,351.67,1055.01,South,True
+352,2023-06-1685851200,2023-06-04T00:00:00,Frank Miller,Webcam,Office Supplies,2,342.21,684.42,Central,True
+353,2023-09-1695960000,2023-09-29T00:00:00,Bob Smith,USB-C Cable,Accesories,4,742.96,2971.84,West,True
+354,2023-07-1690776000,2023-07-31T00:00:00,Henry Taylor,Laptop,Electronics,5,683.41,3417.05,Central,False
+355,2023-08-1693454400,2023-08-31T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,3,811.72,2435.16,South,False
+356,2023-02-1676523600,2023-02-16T00:00:00,David BrownEva Wilson,Keyborad,Accesories,4,391.76,1567.04,West,False
+357,2023-10-1696305600,2023-10-03T00:00:00,David BrownEva Wilson,USB-C Cable,Office Supplies,3,853.57,2560.71,West,False
+358,2023-01-1674363600,2023-01-22T00:00:00,Henry Taylor,Mouse,Office Supplies,5,204.36,1021.8,South,True
+359,2023-01-1673845200,2023-01-16T00:00:00,Alice Johnson,Laptop,Accesories,5,409.59,2047.95,West,True
+360,2023-04-1682136000,2023-04-22T00:00:00,Bob Smith,Notebook,Electronics,5,144.04,720.2,South,True
+361,2023-01-1674018000,2023-01-18T00:00:00,Alice Johnson,PenSet,Electronics,3,993.44,2980.32,West,True
+362,2023-04-1682308800,2023-04-24T00:00:00,Alice Johnson,Headpahens,Electronics,4,991.92,3967.68,South,False
+363,2023-11-1700974800,2023-11-26T00:00:00,Carol Davis,Headpahens,Office Supplies,2,491.81,983.62,West,False
+364,2023-10-1698206400,2023-10-25T00:00:00,Grace Lee,Headpahens,Electronics,4,380.76,1523.04,South,False
+365,2023-07-1689825600,2023-07-20T00:00:00,Henry Taylor,Desk Lamp,Electronics,5,392.06,1960.3,Central,False
+366,2023-03-1679025600,2023-03-17T00:00:00,Carol Davis,Headpahens,Electronics,4,556.72,2226.88,West,False
+367,2023-02-1675832400,2023-02-08T00:00:00,Bob Smith,Notebook,Office Supplies,4,426.34,1705.36,Central,False
+368,2023-10-1697601600,2023-10-18T00:00:00,David BrownEva Wilson,Mouse,Office Supplies,2,549.73,1099.46,South,False
+369,2023-07-1688184000,2023-07-01T00:00:00,Henry Taylor,USB-C Cable,Office Supplies,4,602.41,2409.64,North,False
+370,2023-08-1692763200,2023-08-23T00:00:00,Frank Miller,Mouse,Electronics,4,443.73,1774.92,East,False
+371,2023-07-1690430400,2023-07-27T00:00:00,Grace Lee,USB-C Cable,Office Supplies,4,623.38,2493.52,Central,True
+372,2023-03-1679976000,2023-03-28T00:00:00,Grace Lee,PenSet,Office Supplies,2,365.64,731.28,East,False
+373,2023-01-1673931600,2023-01-17T00:00:00,Grace Lee,Headpahens,Accesories,4,863.02,3452.08,Central,False
+374,2023-10-1698552000,2023-10-29T00:00:00,David BrownEva Wilson,Laptop,Electronics,5,353.81,1769.05,South,True
+375,2023-09-1696046400,2023-09-30T00:00:00,Henry Taylor,Keyborad,Electronics,1,38.5,38.5,South,True
+376,2023-02-1676350800,2023-02-14T00:00:00,Frank Miller,Keyborad,Accesories,4,133.43,533.72,South,True
+377,2023-11-1698984000,2023-11-03T00:00:00,David BrownEva Wilson,PenSet,Electronics,1,620.87,620.87,North,True
+378,2023-06-1686888000,2023-06-16T00:00:00,Alice Johnson,Laptop,Office Supplies,1,762.5,762.5,Central,True
+379,2023-02-1676350800,2023-02-14T00:00:00,Frank Miller,Notebook,Electronics,3,263.69,791.07,West,False
+380,2023-02-1675400400,2023-02-03T00:00:00,Alice Johnson,Monitor,Accesories,4,236.54,946.16,Central,False
+381,2023-01-1673845200,2023-01-16T00:00:00,Bob Smith,Laptop,Accesories,4,191.23,764.92,East,True
+382,2023-12-1703134800,2023-12-21T00:00:00,Carol Davis,Keyborad,Accesories,3,983.62,2950.86,Central,False
+383,2023-10-1697688000,2023-10-19T00:00:00,Bob Smith,Desk Lamp,Office Supplies,5,988.81,4944.05,East,True
+384,2023-08-1691208000,2023-08-05T00:00:00,David BrownEva Wilson,Laptop,Accesories,2,874.74,1749.48,East,False
+385,2023-08-1692072000,2023-08-15T00:00:00,Bob Smith,Keyborad,Office Supplies,1,499.68,499.68,West,True
+386,2023-11-1700629200,2023-11-22T00:00:00,Frank Miller,Notebook,Accesories,2,13.58,27.16,North,True
+387,2023-01-1672808400,2023-01-04T00:00:00,Frank Miller,USB-C Cable,Office Supplies,5,331.17,1655.85,South,True
+388,2023-07-1689307200,2023-07-14T00:00:00,Bob Smith,Notebook,Office Supplies,4,870.1,3480.4,Central,False
+389,2023-09-1695096000,2023-09-19T00:00:00,Bob Smith,Desk Lamp,Office Supplies,1,797.35,797.35,East,True
+390,2023-04-1680840000,2023-04-07T00:00:00,Bob Smith,USB-C Cable,Electronics,1,636.25,636.25,North,True
+391,2023-10-1696910400,2023-10-10T00:00:00,David BrownEva Wilson,Notebook,Accesories,4,497.07,1988.28,West,True
+392,2023-10-1696132800,2023-10-01T00:00:00,Bob Smith,Mouse,Accesories,2,518.37,1036.74,West,False
+393,2023-05-1683432000,2023-05-07T00:00:00,Carol Davis,Mouse,Accesories,5,486.07,2430.35,South,True
+394,2023-07-1689912000,2023-07-21T00:00:00,Frank Miller,Headpahens,Accesories,4,18.28,73.12,North,False
+395,2023-07-1689652800,2023-07-18T00:00:00,Alice Johnson,Monitor,Office Supplies,5,595.39,2976.95,East,True
+396,2023-07-1689566400,2023-07-17T00:00:00,Grace Lee,Desk Lamp,Accesories,4,689.92,2759.68,Central,True
+397,2023-07-1690344000,2023-07-26T00:00:00,Frank Miller,Desk Lamp,Electronics,1,54.72,54.72,East,False
+398,2023-03-1677819600,2023-03-03T00:00:00,Carol Davis,Notebook,Office Supplies,4,302.94,1211.76,East,False
+399,2023-04-1682740800,2023-04-29T00:00:00,Frank Miller,Headpahens,Office Supplies,2,545.3,1090.6,East,True
+400,2023-11-1700888400,2023-11-25T00:00:00,Carol Davis,USB-C Cable,Office Supplies,1,438.98,438.98,West,True
+401,2023-08-1691726400,2023-08-11T00:00:00,Frank Miller,Laptop,Office Supplies,3,950.59,2851.77,East,False
+402,2023-10-1696132800,2023-10-01T00:00:00,Alice Johnson,Webcam,Office Supplies,4,604.84,2419.36,South,False
+403,2023-01-1673845200,2023-01-16T00:00:00,Carol Davis,Monitor,Accesories,4,438.08,1752.32,South,True
+404,2023-03-1678597200,2023-03-12T00:00:00,Bob Smith,Desk Lamp,Accesories,5,436.33,2181.65,East,False
+405,2023-08-1692244800,2023-08-17T00:00:00,Frank Miller,Webcam,Accesories,3,876.01,2628.03,South,False
+406,2023-12-1703739600,2023-12-28T00:00:00,Alice Johnson,Keyborad,Accesories,2,257.64,515.28,East,False
+407,2023-04-1682049600,2023-04-21T00:00:00,Bob Smith,Desk Lamp,Electronics,5,795.02,3975.1,North,True
+408,2023-10-1698638400,2023-10-30T00:00:00,Henry Taylor,Laptop,Electronics,4,212.64,850.56,Central,False
+409,2023-07-1689566400,2023-07-17T00:00:00,David BrownEva Wilson,Headpahens,Office Supplies,1,844.18,844.18,South,False
+410,2023-03-1679457600,2023-03-22T00:00:00,Alice Johnson,Keyborad,Office Supplies,3,11.71,35.13,West,False
+411,2023-06-1685851200,2023-06-04T00:00:00,Carol Davis,Desk Lamp,Electronics,4,153.56,614.24,South,False
+412,2023-12-1703653200,2023-12-27T00:00:00,Bob Smith,Webcam,Accesories,2,527.8,1055.6,West,False
+413,2023-07-1690689600,2023-07-30T00:00:00,Bob Smith,Mouse,Accesories,5,221.76,1108.8,South,False
+414,2023-02-1676005200,2023-02-10T00:00:00,Bob Smith,Mouse,Electronics,3,20.82,62.46,Central,True
+415,2023-09-1695441600,2023-09-23T00:00:00,Carol Davis,Laptop,Accesories,5,109.0,545.0,South,False
+416,2023-01-1673067600,2023-01-07T00:00:00,Frank Miller,Webcam,Office Supplies,5,990.28,4951.4,East,False
+417,2023-08-1692849600,2023-08-24T00:00:00,David BrownEva Wilson,Laptop,Accesories,1,581.85,581.85,North,False
+418,2023-08-1691208000,2023-08-05T00:00:00,Alice Johnson,Webcam,Accesories,4,776.57,3106.28,East,False
+419,2023-07-1688270400,2023-07-02T00:00:00,Bob Smith,Notebook,Office Supplies,2,973.37,1946.74,West,False
+420,2023-06-1686628800,2023-06-13T00:00:00,David BrownEva Wilson,Headpahens,Accesories,4,242.48,969.92,East,False
+421,2023-08-1693108800,2023-08-27T00:00:00,Carol Davis,Webcam,Accesories,5,366.77,1833.85,South,False
+422,2023-09-1695614400,2023-09-25T00:00:00,Bob Smith,Webcam,Office Supplies,2,70.99,141.98,Central,False
+423,2023-02-1677474000,2023-02-27T00:00:00,Henry Taylor,Mouse,Electronics,2,234.09,468.18,South,False
+424,2023-04-1680840000,2023-04-07T00:00:00,Carol Davis,Webcam,Accesories,3,870.84,2612.52,South,False
+425,2023-05-1683950400,2023-05-13T00:00:00,Alice Johnson,Headpahens,Electronics,4,835.12,3340.48,Central,True
+426,2023-12-1703739600,2023-12-28T00:00:00,Frank Miller,Notebook,Office Supplies,2,236.48,472.96,North,False
+427,2023-09-1694664000,2023-09-14T00:00:00,Bob Smith,Webcam,Office Supplies,2,743.4,1486.8,West,True
+428,2023-04-1680494400,2023-04-03T00:00:00,David BrownEva Wilson,Desk Lamp,Office Supplies,2,380.06,760.12,North,False
+429,2023-05-1684728000,2023-05-22T00:00:00,Bob Smith,Laptop,Accesories,1,735.0,735.0,South,False
+430,2023-04-1682568000,2023-04-27T00:00:00,Bob Smith,Webcam,Accesories,2,392.18,784.36,West,True
+431,2023-05-1685073600,2023-05-26T00:00:00,Carol Davis,Mouse,Office Supplies,2,266.67,533.34,North,True
+432,2023-07-1688788800,2023-07-08T00:00:00,Henry Taylor,Webcam,Electronics,2,957.55,1915.1,Central,False
+433,2023-05-1684987200,2023-05-25T00:00:00,Grace Lee,Laptop,Accesories,1,759.35,759.35,Central,True
+434,2023-10-1696478400,2023-10-05T00:00:00,Carol Davis,Mouse,Electronics,2,279.31,558.62,West,True
+435,2023-11-1700110800,2023-11-16T00:00:00,Bob Smith,USB-C Cable,Office Supplies,2,258.27,516.54,West,False
+436,2023-10-1698638400,2023-10-30T00:00:00,Frank Miller,Monitor,Office Supplies,4,731.51,2926.04,South,True
+437,2023-10-1696824000,2023-10-09T00:00:00,Bob Smith,Mouse,Electronics,3,384.65,1153.95,South,True
+438,2023-11-1700024400,2023-11-15T00:00:00,Grace Lee,Monitor,Electronics,5,154.42,772.1,North,True
+439,2023-08-1690948800,2023-08-02T00:00:00,Frank Miller,Mouse,Electronics,5,224.7,1123.5,Central,True
+440,2023-02-1677042000,2023-02-22T00:00:00,Carol Davis,Webcam,Electronics,5,311.83,1559.15,West,False
+441,2023-09-1693713600,2023-09-03T00:00:00,Bob Smith,Laptop,Accesories,4,439.01,1756.04,Central,False
+442,2023-03-1680148800,2023-03-30T00:00:00,Alice Johnson,Webcam,Office Supplies,4,666.09,2664.36,East,False
+443,2023-11-1699070400,2023-11-04T00:00:00,David BrownEva Wilson,Headpahens,Electronics,5,958.4,4792.0,South,True
+444,2023-06-1686542400,2023-06-12T00:00:00,Carol Davis,Desk Lamp,Electronics,2,291.3,582.6,South,True
+445,2023-11-1701147600,2023-11-28T00:00:00,Frank Miller,Webcam,Accesories,4,247.77,991.08,West,False
+446,2023-07-1688788800,2023-07-08T00:00:00,Frank Miller,Webcam,Accesories,3,252.12,756.36,West,False
+447,2023-10-1697083200,2023-10-12T00:00:00,Frank Miller,Laptop,Accesories,3,21.77,65.31,Central,True
+448,2023-02-1677474000,2023-02-27T00:00:00,Frank Miller,Headpahens,Electronics,3,476.77,1430.31,Central,True
+449,2023-11-1701320400,2023-11-30T00:00:00,Grace Lee,Desk Lamp,Electronics,3,947.4,2842.2,West,False
+450,2023-04-1682395200,2023-04-25T00:00:00,Bob Smith,PenSet,Accesories,3,878.3,2634.9,East,True
+451,2023-02-1675227600,2023-02-01T00:00:00,Frank Miller,USB-C Cable,Electronics,4,875.44,3501.76,Central,False
+452,2023-03-1678338000,2023-03-09T00:00:00,Alice Johnson,Mouse,Electronics,3,745.19,2235.57,West,True
+453,2023-10-1696737600,2023-10-08T00:00:00,Grace Lee,Monitor,Accesories,2,147.13,294.26,West,True
+454,2023-02-1676178000,2023-02-12T00:00:00,Carol Davis,PenSet,Accesories,3,158.34,475.02,West,True
+455,2023-11-1699156800,2023-11-05T00:00:00,David BrownEva Wilson,Monitor,Accesories,3,510.36,1531.08,North,True
+456,2023-10-1697774400,2023-10-20T00:00:00,Carol Davis,Desk Lamp,Electronics,3,898.69,2696.07,West,False
+457,2023-10-1697860800,2023-10-21T00:00:00,Grace Lee,Monitor,Accesories,3,235.66,706.98,East,True
+458,2023-10-1697688000,2023-10-19T00:00:00,Carol Davis,Mouse,Accesories,5,513.45,2567.25,Central,True
+459,2023-02-1676869200,2023-02-20T00:00:00,Bob Smith,PenSet,Accesories,3,193.64,580.92,Central,False
+460,2023-11-1700629200,2023-11-22T00:00:00,Carol Davis,Monitor,Electronics,2,542.85,1085.7,South,True
+461,2023-03-1679544000,2023-03-23T00:00:00,Frank Miller,Headpahens,Accesories,4,740.27,2961.08,Central,True
+462,2023-11-1699765200,2023-11-12T00:00:00,Alice Johnson,Headpahens,Accesories,4,872.31,3489.24,East,False
+463,2023-06-1686110400,2023-06-07T00:00:00,Frank Miller,USB-C Cable,Office Supplies,4,906.24,3624.96,East,False
+464,2023-07-1690516800,2023-07-28T00:00:00,Frank Miller,USB-C Cable,Accesories,5,41.68,208.4,Central,False
+465,2023-06-1686628800,2023-06-13T00:00:00,Alice Johnson,Mouse,Accesories,5,213.74,1068.7,East,False
+466,2023-12-1703912400,2023-12-30T00:00:00,Alice Johnson,Keyborad,Accesories,5,885.84,4429.2,South,True
+467,2023-08-1691726400,2023-08-11T00:00:00,Frank Miller,Webcam,Electronics,4,919.86,3679.44,East,False
+468,2023-08-1690862400,2023-08-01T00:00:00,David BrownEva Wilson,Keyborad,Electronics,4,612.81,2451.24,North,False
+469,2023-10-1698206400,2023-10-25T00:00:00,Bob Smith,Headpahens,Office Supplies,2,253.41,506.82,East,False
+470,2023-11-1699938000,2023-11-14T00:00:00,Henry Taylor,Desk Lamp,Electronics,4,418.22,1672.88,Central,True
+471,2023-12-1703134800,2023-12-21T00:00:00,Frank Miller,PenSet,Electronics,3,22.65,67.95,North,False
+472,2023-10-1697601600,2023-10-18T00:00:00,Bob Smith,PenSet,Electronics,4,272.02,1088.08,North,False
+473,2023-05-1684036800,2023-05-14T00:00:00,Bob Smith,PenSet,Accesories,1,377.4,377.4,East,True
+474,2023-05-1685419200,2023-05-30T00:00:00,Frank Miller,Monitor,Electronics,4,539.28,2157.12,West,False
+475,2023-10-1697515200,2023-10-17T00:00:00,Grace Lee,Notebook,Electronics,4,350.93,1403.72,East,True
+476,2023-04-1682136000,2023-04-22T00:00:00,David BrownEva Wilson,Keyborad,Accesories,2,873.38,1746.76,South,True
+477,2023-05-1682913600,2023-05-01T00:00:00,Frank Miller,Headpahens,Accesories,4,290.09,1160.36,West,True
+478,2023-03-1679544000,2023-03-23T00:00:00,Alice Johnson,Notebook,Electronics,2,238.19,476.38,Central,False
+479,2023-08-1692072000,2023-08-15T00:00:00,Grace Lee,Headpahens,Office Supplies,3,313.25,939.75,Central,True
+480,2023-02-1675573200,2023-02-05T00:00:00,Alice Johnson,Headpahens,Accesories,3,787.71,2363.13,Central,True
+481,2023-09-1695873600,2023-09-28T00:00:00,Grace Lee,Webcam,Electronics,5,728.17,3640.85,West,False
+482,2023-03-1679803200,2023-03-26T00:00:00,Henry Taylor,Keyborad,Electronics,2,213.05,426.1,East,False
+483,2023-04-1680753600,2023-04-06T00:00:00,Henry Taylor,Headpahens,Office Supplies,5,538.6,2693.0,West,True
+484,2023-03-1678424400,2023-03-10T00:00:00,Frank Miller,PenSet,Office Supplies,4,247.04,988.16,South,False
+485,2023-10-1698724800,2023-10-31T00:00:00,David BrownEva Wilson,Keyborad,Accesories,5,51.08,255.4,Central,False
+486,2023-05-1683086400,2023-05-03T00:00:00,Carol Davis,Notebook,Electronics,2,511.94,1023.88,South,True
+487,2023-05-1684296000,2023-05-17T00:00:00,David BrownEva Wilson,Laptop,Office Supplies,3,132.31,396.93,Central,False
+488,2023-02-1675918800,2023-02-09T00:00:00,Henry Taylor,PenSet,Office Supplies,2,959.64,1919.28,Central,True
+489,2023-06-1687320000,2023-06-21T00:00:00,David BrownEva Wilson,Laptop,Accesories,3,293.71,881.13,Central,True
+490,2023-07-1688356800,2023-07-03T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,5,265.58,1327.9,West,False
+491,2023-12-1703048400,2023-12-20T00:00:00,Frank Miller,Notebook,Office Supplies,1,919.0,919.0,South,True
+492,2023-05-1683345600,2023-05-06T00:00:00,Alice Johnson,USB-C Cable,Office Supplies,1,762.16,762.16,South,False
+493,2023-10-1697774400,2023-10-20T00:00:00,David BrownEva Wilson,Mouse,Electronics,1,444.84,444.84,South,True
+494,2023-04-1680926400,2023-04-08T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,2,324.29,648.58,East,True
+495,2023-08-1692244800,2023-08-17T00:00:00,Alice Johnson,Headpahens,Accesories,5,955.12,4775.6,East,False
+496,2023-02-1676264400,2023-02-13T00:00:00,Carol Davis,Monitor,Office Supplies,4,674.06,2696.24,East,False
+497,2023-07-1690344000,2023-07-26T00:00:00,Henry Taylor,Mouse,Accesories,3,596.32,1788.96,East,False
+498,2023-02-1677560400,2023-02-28T00:00:00,Henry Taylor,PenSet,Office Supplies,3,89.2,267.6,East,False
+499,2023-10-1697688000,2023-10-19T00:00:00,Bob Smith,Laptop,Office Supplies,3,131.84,395.52,East,False
+500,2023-05-1684900800,2023-05-24T00:00:00,Henry Taylor,Headpahens,Office Supplies,1,474.63,474.63,Central,False
+501,2023-05-1683518400,2023-05-08T00:00:00,Bob Smith,USB-C Cable,Electronics,4,370.72,1482.88,North,False
+502,2023-06-1686542400,2023-06-12T00:00:00,Henry Taylor,Monitor,Office Supplies,1,123.86,123.86,Central,True
+503,2023-02-1677301200,2023-02-25T00:00:00,Carol Davis,Monitor,Electronics,3,130.75,392.25,West,True
+504,2023-09-1695355200,2023-09-22T00:00:00,Carol Davis,Laptop,Electronics,3,643.64,1930.92,North,False
+505,2023-10-1696478400,2023-10-05T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,2,329.73,659.46,West,True
+506,2023-11-1700370000,2023-11-19T00:00:00,David BrownEva Wilson,Webcam,Accesories,5,411.36,2056.8,East,False
+507,2023-10-1696392000,2023-10-04T00:00:00,Bob Smith,Webcam,Electronics,4,345.62,1382.48,West,False
+508,2023-07-1690776000,2023-07-31T00:00:00,David BrownEva Wilson,Notebook,Electronics,5,954.7,4773.5,North,True
+509,2023-12-1703221200,2023-12-22T00:00:00,Frank Miller,Monitor,Office Supplies,1,371.97,371.97,West,False
+510,2023-03-1678338000,2023-03-09T00:00:00,Carol Davis,Laptop,Office Supplies,1,152.32,152.32,Central,True
+511,2023-10-1698292800,2023-10-26T00:00:00,Bob Smith,Headpahens,Electronics,1,945.45,945.45,West,True
+512,2023-10-1698465600,2023-10-28T00:00:00,Henry Taylor,USB-C Cable,Accesories,5,549.95,2749.75,South,True
+513,2023-01-1674622800,2023-01-25T00:00:00,Bob Smith,PenSet,Electronics,2,743.43,1486.86,South,True
+514,2023-10-1698638400,2023-10-30T00:00:00,Bob Smith,Monitor,Electronics,4,320.72,1282.88,South,False
+515,2023-08-1691640000,2023-08-10T00:00:00,Henry Taylor,Keyborad,Electronics,3,561.48,1684.44,North,True
+516,2023-12-1702530000,2023-12-14T00:00:00,Grace Lee,Notebook,Accesories,5,234.86,1174.3,East,True
+517,2023-04-1682308800,2023-04-24T00:00:00,Carol Davis,Mouse,Office Supplies,3,541.79,1625.37,West,False
+518,2023-12-1702875600,2023-12-18T00:00:00,Alice Johnson,Notebook,Accesories,2,491.75,983.5,South,False
+519,2023-02-1675573200,2023-02-05T00:00:00,Frank Miller,Keyborad,Electronics,4,633.91,2535.64,South,False
+520,2023-08-1693022400,2023-08-26T00:00:00,Bob Smith,Monitor,Accesories,5,107.92,539.6,East,True
+521,2023-02-1677474000,2023-02-27T00:00:00,Alice Johnson,Monitor,Office Supplies,1,974.73,974.73,West,True
+522,2023-07-1689220800,2023-07-13T00:00:00,Grace Lee,Webcam,Electronics,1,943.24,943.24,East,False
+523,2023-07-1689307200,2023-07-14T00:00:00,Frank Miller,Webcam,Office Supplies,4,319.36,1277.44,South,True
+524,2023-09-1695960000,2023-09-29T00:00:00,Frank Miller,Laptop,Office Supplies,2,496.13,992.26,South,False
+525,2023-10-1696219200,2023-10-02T00:00:00,David BrownEva Wilson,Headpahens,Electronics,4,697.4,2789.6,West,False
+526,2023-02-1676696400,2023-02-18T00:00:00,Henry Taylor,Keyborad,Accesories,3,335.87,1007.61,North,False
+527,2023-07-1690516800,2023-07-28T00:00:00,Henry Taylor,Keyborad,Office Supplies,3,938.18,2814.54,East,False
+528,2023-06-1686974400,2023-06-17T00:00:00,Carol Davis,Keyborad,Accesories,4,596.09,2384.36,Central,False
+529,2023-01-1672549200,2023-01-01T00:00:00,Bob Smith,Desk Lamp,Accesories,1,197.2,197.2,East,False
+530,2023-12-1702357200,2023-12-12T00:00:00,Carol Davis,Headpahens,Office Supplies,4,168.51,674.04,North,False
+531,2023-09-1693972800,2023-09-06T00:00:00,Bob Smith,Mouse,Office Supplies,4,807.63,3230.52,Central,True
+532,2023-01-1674363600,2023-01-22T00:00:00,Bob Smith,USB-C Cable,Accesories,1,264.19,264.19,North,True
+533,2023-10-1698552000,2023-10-29T00:00:00,Grace Lee,Laptop,Electronics,2,89.12,178.24,North,True
+534,2023-07-1690257600,2023-07-25T00:00:00,Bob Smith,Monitor,Electronics,5,210.57,1052.85,North,False
+535,2023-10-1698120000,2023-10-24T00:00:00,Carol Davis,Mouse,Accesories,1,946.41,946.41,East,False
+536,2023-03-1677906000,2023-03-04T00:00:00,Carol Davis,Notebook,Electronics,2,785.15,1570.3,South,True
+537,2023-02-1675659600,2023-02-06T00:00:00,Henry Taylor,Mouse,Electronics,3,903.73,2711.19,East,False
+538,2023-04-1681272000,2023-04-12T00:00:00,Grace Lee,USB-C Cable,Office Supplies,2,362.11,724.22,East,False
+539,2023-02-1675486800,2023-02-04T00:00:00,Henry Taylor,Monitor,Electronics,3,393.78,1181.34,East,True
+540,2023-05-1684296000,2023-05-17T00:00:00,Frank Miller,Mouse,Accesories,2,847.75,1695.5,North,True
+541,2023-09-1695096000,2023-09-19T00:00:00,Bob Smith,PenSet,Office Supplies,4,45.4,181.6,Central,True
+542,2023-04-1682222400,2023-04-23T00:00:00,Grace Lee,Laptop,Electronics,3,765.08,2295.24,Central,True
+543,2023-04-1680408000,2023-04-02T00:00:00,Henry Taylor,Headpahens,Accesories,3,273.74,821.22,South,True
+544,2023-10-1698379200,2023-10-27T00:00:00,Frank Miller,PenSet,Electronics,1,190.99,190.99,North,True
+545,2023-05-1685160000,2023-05-27T00:00:00,Henry Taylor,Mouse,Electronics,3,883.14,2649.42,West,True
+546,2023-03-1679803200,2023-03-26T00:00:00,Henry Taylor,Headpahens,Office Supplies,1,228.6,228.6,North,True
+547,2023-01-1675054800,2023-01-30T00:00:00,Bob Smith,Monitor,Electronics,2,444.86,889.72,West,False
+548,2023-02-1676178000,2023-02-12T00:00:00,Carol Davis,Laptop,Electronics,5,430.78,2153.9,South,True
+549,2023-04-1680580800,2023-04-04T00:00:00,Alice Johnson,Laptop,Accesories,5,794.71,3973.55,South,False
+550,2023-11-1699246800,2023-11-06T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,2,361.29,722.58,North,True
+551,2023-05-1683259200,2023-05-05T00:00:00,Henry Taylor,Headpahens,Office Supplies,1,756.47,756.47,East,True
+552,2023-05-1684468800,2023-05-19T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,4,488.92,1955.68,Central,False
+553,2023-12-1701925200,2023-12-07T00:00:00,Carol Davis,Laptop,Accesories,4,148.19,592.76,West,False
+554,2023-10-1696651200,2023-10-07T00:00:00,Henry Taylor,Webcam,Electronics,1,747.2,747.2,East,False
+555,2023-06-1688097600,2023-06-30T00:00:00,Bob Smith,Keyborad,Electronics,1,101.59,101.59,East,False
+556,2023-06-1686369600,2023-06-10T00:00:00,Alice Johnson,Monitor,Office Supplies,2,63.96,127.92,North,True
+557,2023-11-1700197200,2023-11-17T00:00:00,Alice Johnson,PenSet,Electronics,5,454.08,2270.4,East,True
+558,2023-05-1684555200,2023-05-20T00:00:00,Henry Taylor,PenSet,Office Supplies,2,628.19,1256.38,Central,False
+559,2023-05-1685419200,2023-05-30T00:00:00,Bob Smith,Notebook,Accesories,1,174.3,174.3,East,False
+560,2023-06-1687838400,2023-06-27T00:00:00,Carol Davis,USB-C Cable,Accesories,2,912.85,1825.7,North,False
+561,2023-02-1676264400,2023-02-13T00:00:00,Alice Johnson,PenSet,Accesories,1,309.96,309.96,North,True
+562,2023-06-1687752000,2023-06-26T00:00:00,Bob Smith,Webcam,Accesories,1,251.17,251.17,East,False
+563,2023-08-1691726400,2023-08-11T00:00:00,Carol Davis,Mouse,Office Supplies,1,811.9,811.9,North,True
+564,2023-09-1694664000,2023-09-14T00:00:00,David BrownEva Wilson,Mouse,Electronics,5,649.9,3249.5,South,True
+565,2023-10-1696305600,2023-10-03T00:00:00,Bob Smith,Notebook,Electronics,2,926.89,1853.78,West,False
+566,2023-04-1680321600,2023-04-01T00:00:00,Henry Taylor,Notebook,Accesories,5,678.23,3391.15,East,False
+567,2023-12-1703566800,2023-12-26T00:00:00,Alice Johnson,Desk Lamp,Accesories,2,671.35,1342.7,North,False
+568,2023-10-1696305600,2023-10-03T00:00:00,Grace Lee,Notebook,Office Supplies,5,992.78,4963.9,East,True
+569,2023-02-1677474000,2023-02-27T00:00:00,David BrownEva Wilson,Headpahens,Accesories,5,26.29,131.45,East,True
+570,2023-09-1695614400,2023-09-25T00:00:00,Bob Smith,Webcam,Office Supplies,3,720.32,2160.96,West,True
+571,2023-01-1675054800,2023-01-30T00:00:00,Frank Miller,Mouse,Electronics,4,496.82,1987.28,South,True
+572,2023-04-1681358400,2023-04-13T00:00:00,Alice Johnson,Keyborad,Electronics,1,442.48,442.48,East,True
+573,2023-01-1672635600,2023-01-02T00:00:00,Henry Taylor,Monitor,Electronics,5,656.15,3280.75,East,True
+574,2023-02-1676091600,2023-02-11T00:00:00,Bob Smith,Desk Lamp,Accesories,1,308.18,308.18,West,True
+575,2023-12-1703566800,2023-12-26T00:00:00,David BrownEva Wilson,Headpahens,Electronics,1,563.51,563.51,East,True
+576,2023-08-1692331200,2023-08-18T00:00:00,Bob Smith,Keyborad,Accesories,2,80.22,160.44,East,True
+577,2023-08-1692244800,2023-08-17T00:00:00,Frank Miller,USB-C Cable,Accesories,1,846.28,846.28,West,True
+578,2023-10-1696651200,2023-10-07T00:00:00,Grace Lee,Desk Lamp,Accesories,5,741.38,3706.9,North,True
+579,2023-04-1681963200,2023-04-20T00:00:00,Henry Taylor,PenSet,Electronics,3,330.32,990.96,East,True
+580,2023-03-1677992400,2023-03-05T00:00:00,Grace Lee,USB-C Cable,Electronics,2,93.34,186.68,West,True
+581,2023-10-1696478400,2023-10-05T00:00:00,David BrownEva Wilson,Monitor,Accesories,4,822.44,3289.76,North,False
+582,2023-06-1686542400,2023-06-12T00:00:00,Frank Miller,Monitor,Electronics,3,670.48,2011.44,West,False
+583,2023-08-1691726400,2023-08-11T00:00:00,Carol Davis,PenSet,Office Supplies,5,755.64,3778.2,West,True
+584,2023-11-1699506000,2023-11-09T00:00:00,Carol Davis,Keyborad,Accesories,2,12.86,25.72,South,False
+585,2023-06-1687060800,2023-06-18T00:00:00,David BrownEva Wilson,Headpahens,Accesories,5,66.12,330.6,North,False
+586,2023-06-1686888000,2023-06-16T00:00:00,Henry Taylor,Keyborad,Office Supplies,3,635.4,1906.2,North,False
+587,2023-02-1676955600,2023-02-21T00:00:00,Bob Smith,Desk Lamp,Electronics,5,558.93,2794.65,South,False
+588,2023-07-1690776000,2023-07-31T00:00:00,Frank Miller,Desk Lamp,Accesories,1,203.71,203.71,West,True
+589,2023-01-1674190800,2023-01-20T00:00:00,Henry Taylor,Laptop,Office Supplies,2,921.94,1843.88,East,False
+590,2023-10-1697947200,2023-10-22T00:00:00,Alice Johnson,Laptop,Office Supplies,5,54.86,274.3,East,True
+591,2023-04-1682740800,2023-04-29T00:00:00,Frank Miller,Notebook,Electronics,4,47.91,191.64,Central,True
+592,2023-04-1681444800,2023-04-14T00:00:00,Carol Davis,PenSet,Accesories,4,19.23,76.92,Central,False
+593,2023-11-1700197200,2023-11-17T00:00:00,Bob Smith,Mouse,Office Supplies,5,99.79,498.95,East,True
+594,2023-09-1693972800,2023-09-06T00:00:00,Carol Davis,Notebook,Electronics,4,607.59,2430.36,Central,False
+595,2023-01-1673067600,2023-01-07T00:00:00,Bob Smith,Webcam,Office Supplies,3,145.99,437.97,West,False
+596,2023-06-1685764800,2023-06-03T00:00:00,Henry Taylor,Mouse,Accesories,4,118.08,472.32,North,False
+597,2023-01-1672981200,2023-01-06T00:00:00,Carol Davis,Mouse,Office Supplies,5,265.62,1328.1,Central,False
+598,2023-09-1693972800,2023-09-06T00:00:00,Carol Davis,Webcam,Accesories,5,946.25,4731.25,West,True
+599,2023-01-1672981200,2023-01-06T00:00:00,David BrownEva Wilson,Headpahens,Accesories,5,163.49,817.45,South,False
+600,2023-05-1684641600,2023-05-21T00:00:00,Bob Smith,Webcam,Electronics,1,467.75,467.75,East,False
+601,2023-11-1701061200,2023-11-27T00:00:00,David BrownEva Wilson,Keyborad,Electronics,2,353.83,707.66,West,False
+602,2023-03-1678078800,2023-03-06T00:00:00,Bob Smith,Monitor,Office Supplies,1,461.74,461.74,East,True
+603,2023-02-1676955600,2023-02-21T00:00:00,Henry Taylor,PenSet,Accesories,3,211.15,633.45,East,False
+604,2023-01-1673154000,2023-01-08T00:00:00,Henry Taylor,Monitor,Office Supplies,2,574.64,1149.28,Central,False
+605,2023-11-1700110800,2023-11-16T00:00:00,David BrownEva Wilson,Headpahens,Accesories,4,227.72,910.88,North,False
+606,2023-08-1692072000,2023-08-15T00:00:00,Grace Lee,Desk Lamp,Electronics,1,583.25,583.25,South,True
+607,2023-07-1689739200,2023-07-19T00:00:00,Bob Smith,Keyborad,Accesories,2,743.11,1486.22,West,True
+608,2023-01-1673154000,2023-01-08T00:00:00,Frank Miller,PenSet,Electronics,3,789.46,2368.38,Central,False
+609,2023-04-1681272000,2023-04-12T00:00:00,Bob Smith,PenSet,Electronics,5,489.04,2445.2,West,False
+610,2023-12-1701666000,2023-12-04T00:00:00,Bob Smith,Mouse,Office Supplies,1,954.26,954.26,Central,False
+611,2023-05-1683000000,2023-05-02T00:00:00,David BrownEva Wilson,Mouse,Electronics,4,466.78,1867.12,Central,False
+612,2023-08-1691380800,2023-08-07T00:00:00,David BrownEva Wilson,Monitor,Electronics,5,239.11,1195.55,North,False
+613,2023-01-1672808400,2023-01-04T00:00:00,Frank Miller,Monitor,Electronics,3,865.3,2595.9,East,True
+614,2023-05-1683518400,2023-05-08T00:00:00,David BrownEva Wilson,Desk Lamp,Office Supplies,2,229.3,458.6,Central,True
+615,2023-08-1693454400,2023-08-31T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,4,874.66,3498.64,North,False
+616,2023-06-1686888000,2023-06-16T00:00:00,Henry Taylor,Laptop,Office Supplies,2,95.48,190.96,South,False
+617,2023-11-1699333200,2023-11-07T00:00:00,Henry Taylor,Webcam,Accesories,2,902.91,1805.82,West,False
+618,2023-04-1680667200,2023-04-05T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,4,515.97,2063.88,East,False
+619,2023-01-1674190800,2023-01-20T00:00:00,Grace Lee,Laptop,Electronics,1,618.87,618.87,Central,True
+620,2023-01-1672722000,2023-01-03T00:00:00,Carol Davis,Webcam,Office Supplies,4,856.19,3424.76,Central,True
+621,2023-10-1697342400,2023-10-15T00:00:00,Frank Miller,Webcam,Electronics,1,586.77,586.77,East,True
+622,2023-10-1696132800,2023-10-01T00:00:00,Carol Davis,Mouse,Electronics,4,759.9,3039.6,West,True
+623,2023-04-1680321600,2023-04-01T00:00:00,Carol Davis,Headpahens,Accesories,2,753.25,1506.5,West,False
+624,2023-04-1681185600,2023-04-11T00:00:00,Henry Taylor,PenSet,Accesories,2,485.49,970.98,South,False
+625,2023-11-1700542800,2023-11-21T00:00:00,Bob Smith,USB-C Cable,Office Supplies,1,523.87,523.87,South,False
+626,2023-04-1681444800,2023-04-14T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,1,806.96,806.96,West,True
+627,2023-06-1686456000,2023-06-11T00:00:00,David BrownEva Wilson,Headpahens,Accesories,3,859.2,2577.6,North,False
+628,2023-01-1673845200,2023-01-16T00:00:00,Frank Miller,USB-C Cable,Office Supplies,4,529.07,2116.28,South,True
+629,2023-05-1685160000,2023-05-27T00:00:00,David BrownEva Wilson,Notebook,Accesories,3,484.67,1454.01,West,False
+630,2023-08-1693195200,2023-08-28T00:00:00,Grace Lee,Desk Lamp,Office Supplies,2,723.79,1447.58,East,False
+631,2023-01-1673326800,2023-01-10T00:00:00,Carol Davis,Laptop,Office Supplies,4,481.13,1924.52,North,True
+632,2023-01-1673672400,2023-01-14T00:00:00,Alice Johnson,Monitor,Office Supplies,3,78.45,235.35,East,True
+633,2023-10-1696392000,2023-10-04T00:00:00,Carol Davis,USB-C Cable,Office Supplies,4,659.89,2639.56,Central,True
+634,2023-08-1690948800,2023-08-02T00:00:00,Grace Lee,Headpahens,Accesories,1,468.44,468.44,East,True
+635,2023-11-1700370000,2023-11-19T00:00:00,Carol Davis,Monitor,Electronics,4,742.12,2968.48,West,True
+636,2023-08-1691121600,2023-08-04T00:00:00,Alice Johnson,USB-C Cable,Electronics,2,427.98,855.96,West,False
+637,2023-01-1673499600,2023-01-12T00:00:00,Alice Johnson,PenSet,Office Supplies,4,148.24,592.96,South,False
+638,2023-10-1697256000,2023-10-14T00:00:00,Bob Smith,PenSet,Accesories,5,392.07,1960.35,East,False
+639,2023-07-1690171200,2023-07-24T00:00:00,Henry Taylor,Notebook,Accesories,5,817.89,4089.45,South,False
+640,2023-08-1690948800,2023-08-02T00:00:00,David BrownEva Wilson,Headpahens,Electronics,3,580.29,1740.87,South,False
+641,2023-08-1691208000,2023-08-05T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,2,624.03,1248.06,Central,False
+642,2023-09-1693713600,2023-09-03T00:00:00,Bob Smith,Mouse,Accesories,2,147.6,295.2,North,False
+643,2023-07-1689393600,2023-07-15T00:00:00,Frank Miller,Headpahens,Electronics,2,702.31,1404.62,South,False
+644,2023-03-1679112000,2023-03-18T00:00:00,Grace Lee,Keyborad,Electronics,4,251.18,1004.72,Central,False
+645,2023-12-1703912400,2023-12-30T00:00:00,Carol Davis,Headpahens,Accesories,3,666.83,2000.49,West,False
+646,2023-04-1682395200,2023-04-25T00:00:00,Frank Miller,Monitor,Electronics,3,600.21,1800.63,North,True
+647,2023-01-1673672400,2023-01-14T00:00:00,Grace Lee,Laptop,Electronics,5,111.29,556.45,East,False
+648,2023-09-1694923200,2023-09-17T00:00:00,David BrownEva Wilson,Keyborad,Accesories,1,976.67,976.67,West,True
+649,2023-08-1691294400,2023-08-06T00:00:00,Bob Smith,Headpahens,Electronics,3,637.22,1911.66,West,True
+650,2023-07-1690430400,2023-07-27T00:00:00,Henry Taylor,Notebook,Office Supplies,5,776.23,3881.15,East,False
+651,2023-03-1678597200,2023-03-12T00:00:00,Henry Taylor,Desk Lamp,Office Supplies,2,198.97,397.94,East,True
+652,2023-07-1689220800,2023-07-13T00:00:00,Carol Davis,Monitor,Office Supplies,1,152.49,152.49,West,False
+653,2023-11-1700456400,2023-11-20T00:00:00,Frank Miller,USB-C Cable,Accesories,3,835.18,2505.54,North,True
+654,2023-09-1694059200,2023-09-07T00:00:00,David BrownEva Wilson,Webcam,Electronics,4,341.06,1364.24,South,False
+655,2023-08-1692331200,2023-08-18T00:00:00,Carol Davis,Monitor,Office Supplies,2,639.09,1278.18,South,True
+656,2023-10-1696996800,2023-10-11T00:00:00,Alice Johnson,Mouse,Electronics,2,428.99,857.98,South,True
+657,2023-05-1683259200,2023-05-05T00:00:00,Frank Miller,Mouse,Office Supplies,2,697.09,1394.18,Central,True
+658,2023-06-1688097600,2023-06-30T00:00:00,Bob Smith,Monitor,Office Supplies,2,662.61,1325.22,West,True
+659,2023-02-1676523600,2023-02-16T00:00:00,Frank Miller,Headpahens,Electronics,5,197.53,987.65,Central,True
+660,2023-01-1674277200,2023-01-21T00:00:00,Henry Taylor,Keyborad,Office Supplies,3,596.48,1789.44,West,False
+661,2023-09-1693540800,2023-09-01T00:00:00,Bob Smith,Desk Lamp,Electronics,2,369.78,739.56,East,False
+662,2023-08-1692417600,2023-08-19T00:00:00,Bob Smith,Notebook,Electronics,5,697.42,3487.1,West,True
+663,2023-12-1701406800,2023-12-01T00:00:00,Henry Taylor,Headpahens,Electronics,5,261.66,1308.3,Central,False
+664,2023-12-1702098000,2023-12-09T00:00:00,Alice Johnson,Keyborad,Electronics,4,370.01,1480.04,East,True
+665,2023-04-1682827200,2023-04-30T00:00:00,Frank Miller,PenSet,Accesories,4,63.0,252.0,North,True
+666,2023-05-1685505600,2023-05-31T00:00:00,Carol Davis,Monitor,Accesories,4,254.77,1019.08,East,False
+667,2023-05-1685073600,2023-05-26T00:00:00,Henry Taylor,Monitor,Accesories,5,20.79,103.95,Central,False
+668,2023-11-1701147600,2023-11-28T00:00:00,Bob Smith,Monitor,Electronics,4,460.58,1842.32,South,False
+669,2023-06-1686110400,2023-06-07T00:00:00,Carol Davis,Notebook,Accesories,3,398.22,1194.66,West,True
+670,2023-07-1689134400,2023-07-12T00:00:00,Grace Lee,Desk Lamp,Accesories,3,474.55,1423.65,North,False
+671,2023-05-1682913600,2023-05-01T00:00:00,Alice Johnson,Headpahens,Accesories,3,46.12,138.36,South,False
+672,2023-09-1695355200,2023-09-22T00:00:00,Carol Davis,PenSet,Accesories,5,357.4,1787.0,West,False
+673,2023-10-1696737600,2023-10-08T00:00:00,Carol Davis,Monitor,Accesories,3,603.46,1810.38,North,False
+674,2023-03-1679025600,2023-03-17T00:00:00,Alice Johnson,Desk Lamp,Office Supplies,5,834.99,4174.95,West,True
+675,2023-10-1698638400,2023-10-30T00:00:00,Bob Smith,Webcam,Office Supplies,5,880.79,4403.95,East,False
+676,2023-04-1681617600,2023-04-16T00:00:00,Henry Taylor,USB-C Cable,Office Supplies,3,936.03,2808.09,West,True
+677,2023-06-1686801600,2023-06-15T00:00:00,Alice Johnson,Headpahens,Accesories,5,422.9,2114.5,North,True
+678,2023-06-1687233600,2023-06-20T00:00:00,Carol Davis,PenSet,Office Supplies,5,488.67,2443.35,North,True
+679,2023-01-1673413200,2023-01-11T00:00:00,Alice Johnson,PenSet,Office Supplies,2,854.55,1709.1,North,True
+680,2023-08-1692244800,2023-08-17T00:00:00,Grace Lee,Monitor,Accesories,4,274.4,1097.6,South,True
+681,2023-11-1699938000,2023-11-14T00:00:00,Bob Smith,Laptop,Accesories,1,836.85,836.85,North,True
+682,2023-11-1699333200,2023-11-07T00:00:00,David BrownEva Wilson,Headpahens,Office Supplies,5,209.81,1049.05,East,True
+683,2023-04-1681790400,2023-04-18T00:00:00,David BrownEva Wilson,Webcam,Electronics,4,386.35,1545.4,South,False
+684,2023-01-1674622800,2023-01-25T00:00:00,Henry Taylor,Mouse,Electronics,3,587.22,1761.66,East,False
+685,2023-10-1697428800,2023-10-16T00:00:00,Bob Smith,Mouse,Office Supplies,5,74.71,373.55,West,False
+686,2023-08-1691035200,2023-08-03T00:00:00,Henry Taylor,Desk Lamp,Office Supplies,5,130.88,654.4,East,False
+687,2023-09-1695787200,2023-09-27T00:00:00,Alice Johnson,Notebook,Office Supplies,3,820.99,2462.97,Central,True
+688,2023-08-1693195200,2023-08-28T00:00:00,Bob Smith,Desk Lamp,Accesories,5,614.55,3072.75,West,False
+689,2023-12-1703998800,2023-12-31T00:00:00,Grace Lee,Notebook,Office Supplies,4,163.07,652.28,South,True
+690,2023-07-1690344000,2023-07-26T00:00:00,Frank Miller,USB-C Cable,Office Supplies,3,15.26,45.78,South,True
+691,2023-04-1682654400,2023-04-28T00:00:00,David BrownEva Wilson,Mouse,Office Supplies,2,398.47,796.94,Central,False
+692,2023-06-1687579200,2023-06-24T00:00:00,Alice Johnson,USB-C Cable,Office Supplies,5,822.96,4114.8,Central,False
+693,2023-03-1679025600,2023-03-17T00:00:00,Grace Lee,Headpahens,Office Supplies,1,98.73,98.73,North,False
+694,2023-04-1680753600,2023-04-06T00:00:00,Grace Lee,Headpahens,Office Supplies,5,243.94,1219.7,West,False
+695,2023-05-1683864000,2023-05-12T00:00:00,David BrownEva Wilson,Notebook,Electronics,3,683.79,2051.37,West,True
+696,2023-04-1682049600,2023-04-21T00:00:00,Carol Davis,Mouse,Office Supplies,1,980.01,980.01,East,True
+697,2023-09-1695009600,2023-09-18T00:00:00,Alice Johnson,Desk Lamp,Accesories,1,906.64,906.64,Central,True
+698,2023-08-1692936000,2023-08-25T00:00:00,Bob Smith,PenSet,Electronics,5,713.83,3569.15,East,True
+699,2023-02-1676955600,2023-02-21T00:00:00,Frank Miller,Desk Lamp,Office Supplies,4,958.17,3832.68,Central,False
+700,2023-12-1702702800,2023-12-16T00:00:00,Henry Taylor,Laptop,Accesories,4,188.95,755.8,South,True
+701,2023-05-1683604800,2023-05-09T00:00:00,Bob Smith,Headpahens,Office Supplies,4,721.89,2887.56,West,False
+702,2023-07-1689220800,2023-07-13T00:00:00,Alice Johnson,PenSet,Office Supplies,5,124.68,623.4,West,True
+703,2023-06-1686369600,2023-06-10T00:00:00,Frank Miller,Keyborad,Electronics,5,337.53,1687.65,South,False
+704,2023-02-1677128400,2023-02-23T00:00:00,Alice Johnson,Webcam,Office Supplies,2,351.25,702.5,South,False
+705,2023-07-1688356800,2023-07-03T00:00:00,Bob Smith,Desk Lamp,Electronics,2,647.69,1295.38,Central,False
+706,2023-03-1679630400,2023-03-24T00:00:00,Grace Lee,USB-C Cable,Office Supplies,4,893.52,3574.08,East,False
+707,2023-02-1677042000,2023-02-22T00:00:00,Frank Miller,Desk Lamp,Accesories,5,302.18,1510.9,West,True
+708,2023-08-1691812800,2023-08-12T00:00:00,Henry Taylor,Webcam,Accesories,2,957.15,1914.3,Central,True
+709,2023-10-1697083200,2023-10-12T00:00:00,Grace Lee,Notebook,Electronics,5,233.76,1168.8,Central,True
+710,2023-02-1676350800,2023-02-14T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,3,367.86,1103.58,Central,False
+711,2023-04-1681272000,2023-04-12T00:00:00,Bob Smith,Notebook,Office Supplies,1,138.64,138.64,West,True
+712,2023-10-1696910400,2023-10-10T00:00:00,Carol Davis,Laptop,Electronics,4,494.97,1979.88,North,True
+713,2023-05-1684036800,2023-05-14T00:00:00,Bob Smith,PenSet,Electronics,5,734.7,3673.5,West,True
+714,2023-03-1677819600,2023-03-03T00:00:00,Alice Johnson,Keyborad,Accesories,2,933.92,1867.84,South,False
+715,2023-05-1683777600,2023-05-11T00:00:00,Henry Taylor,Notebook,Accesories,1,228.39,228.39,West,False
+716,2023-10-1696564800,2023-10-06T00:00:00,Grace Lee,Notebook,Electronics,3,412.54,1237.62,Central,True
+717,2023-11-1700715600,2023-11-23T00:00:00,Grace Lee,Desk Lamp,Electronics,3,693.51,2080.53,East,False
+718,2023-10-1698379200,2023-10-27T00:00:00,David BrownEva Wilson,Webcam,Accesories,2,848.22,1696.44,West,False
+719,2023-01-1672549200,2023-01-01T00:00:00,Bob Smith,Desk Lamp,Office Supplies,4,421.48,1685.92,East,True
+720,2023-12-1703566800,2023-12-26T00:00:00,Bob Smith,Laptop,Accesories,4,755.09,3020.36,East,True
+721,2023-04-1681099200,2023-04-10T00:00:00,Bob Smith,Notebook,Electronics,1,429.82,429.82,South,False
+722,2023-11-1699592400,2023-11-10T00:00:00,Henry Taylor,Laptop,Electronics,3,713.52,2140.56,South,False
+723,2023-12-1701493200,2023-12-02T00:00:00,Grace Lee,USB-C Cable,Accesories,2,317.01,634.02,Central,True
+724,2023-10-1697774400,2023-10-20T00:00:00,Grace Lee,Laptop,Office Supplies,1,281.24,281.24,South,True
+725,2023-04-1682308800,2023-04-24T00:00:00,Henry Taylor,Keyborad,Electronics,4,963.42,3853.68,North,True
+726,2023-08-1693281600,2023-08-29T00:00:00,Grace Lee,Desk Lamp,Electronics,3,202.53,607.59,East,True
+727,2023-05-1684900800,2023-05-24T00:00:00,Grace Lee,Mouse,Office Supplies,4,203.14,812.56,North,True
+728,2023-03-1680062400,2023-03-29T00:00:00,Grace Lee,Monitor,Accesories,2,139.62,279.24,West,True
+729,2023-12-1702098000,2023-12-09T00:00:00,Frank Miller,Monitor,Office Supplies,3,889.85,2669.55,South,True
+730,2023-10-1697083200,2023-10-12T00:00:00,Frank Miller,Webcam,Office Supplies,3,715.01,2145.03,Central,False
+731,2023-12-1702443600,2023-12-13T00:00:00,Frank Miller,Keyborad,Electronics,3,857.47,2572.41,East,False
+732,2023-08-1692331200,2023-08-18T00:00:00,Frank Miller,USB-C Cable,Accesories,1,91.55,91.55,South,False
+733,2023-11-1699765200,2023-11-12T00:00:00,David BrownEva Wilson,Monitor,Electronics,1,214.77,214.77,North,False
+734,2023-02-1677042000,2023-02-22T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,4,208.38,833.52,Central,True
+735,2023-01-1673931600,2023-01-17T00:00:00,Grace Lee,Mouse,Accesories,2,955.29,1910.58,East,False
+736,2023-10-1697169600,2023-10-13T00:00:00,Carol Davis,Mouse,Office Supplies,4,737.6,2950.4,East,False
+737,2023-07-1689998400,2023-07-22T00:00:00,Grace Lee,Notebook,Office Supplies,4,616.1,2464.4,Central,False
+738,2023-02-1676869200,2023-02-20T00:00:00,Bob Smith,Webcam,Electronics,1,137.29,137.29,North,True
+739,2023-09-1695960000,2023-09-29T00:00:00,Carol Davis,Webcam,Accesories,1,630.97,630.97,North,False
+740,2023-01-1672981200,2023-01-06T00:00:00,Henry Taylor,Headpahens,Electronics,2,853.55,1707.1,South,True
+741,2023-07-1688443200,2023-07-04T00:00:00,Carol Davis,Mouse,Electronics,1,944.26,944.26,West,False
+742,2023-02-1675400400,2023-02-03T00:00:00,David BrownEva Wilson,Headpahens,Office Supplies,3,302.85,908.55,North,False
+743,2023-05-1683432000,2023-05-07T00:00:00,Henry Taylor,Laptop,Office Supplies,4,167.53,670.12,Central,False
+744,2023-09-1694145600,2023-09-08T00:00:00,Frank Miller,Mouse,Electronics,2,922.69,1845.38,Central,True
+745,2023-12-1703221200,2023-12-22T00:00:00,Grace Lee,PenSet,Electronics,1,382.46,382.46,South,False
+746,2023-07-1689825600,2023-07-20T00:00:00,Bob Smith,Mouse,Electronics,1,550.68,550.68,North,False
+747,2023-01-1672894800,2023-01-05T00:00:00,Grace Lee,Keyborad,Office Supplies,4,892.7,3570.8,East,False
+748,2023-06-1685678400,2023-06-02T00:00:00,Grace Lee,PenSet,Accesories,3,136.56,409.68,North,False
+749,2023-03-1678939200,2023-03-16T00:00:00,Alice Johnson,Keyborad,Accesories,4,180.25,721.0,East,True
+750,2023-10-1696996800,2023-10-11T00:00:00,Alice Johnson,Monitor,Accesories,5,678.5,3392.5,East,True
+751,2023-06-1687060800,2023-06-18T00:00:00,Alice Johnson,Notebook,Electronics,2,867.34,1734.68,Central,True
+752,2023-10-1696996800,2023-10-11T00:00:00,Carol Davis,Desk Lamp,Accesories,1,646.82,646.82,East,False
+753,2023-07-1690776000,2023-07-31T00:00:00,Grace Lee,USB-C Cable,Electronics,1,127.56,127.56,East,True
+754,2023-03-1679889600,2023-03-27T00:00:00,Henry Taylor,Mouse,Office Supplies,5,555.56,2777.8,North,False
+755,2023-12-1701838800,2023-12-06T00:00:00,Grace Lee,USB-C Cable,Office Supplies,2,532.54,1065.08,Central,True
+756,2023-08-1691985600,2023-08-14T00:00:00,Alice Johnson,Mouse,Office Supplies,1,130.48,130.48,South,True
+757,2023-01-1672635600,2023-01-02T00:00:00,David BrownEva Wilson,Laptop,Electronics,5,640.08,3200.4,West,True
+758,2023-11-1700456400,2023-11-20T00:00:00,David BrownEva Wilson,Monitor,Accesories,5,403.58,2017.9,South,False
+759,2023-01-1672635600,2023-01-02T00:00:00,Bob Smith,Laptop,Electronics,2,833.34,1666.68,West,False
+760,2023-05-1684555200,2023-05-20T00:00:00,Bob Smith,Keyborad,Accesories,2,193.57,387.14,Central,False
+761,2023-01-1674190800,2023-01-20T00:00:00,Grace Lee,USB-C Cable,Accesories,2,153.34,306.68,South,False
+762,2023-09-1694750400,2023-09-15T00:00:00,Grace Lee,Webcam,Office Supplies,4,497.26,1989.04,West,False
+763,2023-09-1694664000,2023-09-14T00:00:00,Carol Davis,Monitor,Office Supplies,5,213.97,1069.85,Central,True
+764,2023-01-1674104400,2023-01-19T00:00:00,Grace Lee,Monitor,Electronics,1,109.97,109.97,West,True
+765,2023-10-1697428800,2023-10-16T00:00:00,Grace Lee,Monitor,Electronics,4,589.83,2359.32,Central,True
+766,2023-03-1679112000,2023-03-18T00:00:00,Bob Smith,USB-C Cable,Electronics,4,172.48,689.92,Central,True
+767,2023-07-1689825600,2023-07-20T00:00:00,Frank Miller,Headpahens,Office Supplies,2,187.51,375.02,North,False
+768,2023-01-1672549200,2023-01-01T00:00:00,Bob Smith,Mouse,Accesories,4,882.26,3529.04,Central,True
+769,2023-03-1678597200,2023-03-12T00:00:00,Bob Smith,Laptop,Electronics,5,493.76,2468.8,West,False
+770,2023-03-1678251600,2023-03-08T00:00:00,Carol Davis,Mouse,Electronics,5,204.04,1020.2,Central,False
+771,2023-05-1685073600,2023-05-26T00:00:00,David BrownEva Wilson,Mouse,Office Supplies,2,61.22,122.44,Central,True
+772,2023-03-1677819600,2023-03-03T00:00:00,David BrownEva Wilson,Notebook,Accesories,2,230.57,461.14,Central,False
+773,2023-11-1700110800,2023-11-16T00:00:00,Bob Smith,Desk Lamp,Accesories,4,799.24,3196.96,Central,False
+774,2023-01-1674622800,2023-01-25T00:00:00,Carol Davis,PenSet,Office Supplies,5,532.48,2662.4,West,True
+775,2023-09-1694577600,2023-09-13T00:00:00,Grace Lee,Laptop,Accesories,1,140.41,140.41,North,False
+776,2023-11-1699506000,2023-11-09T00:00:00,Alice Johnson,Notebook,Accesories,1,936.02,936.02,East,False
+777,2023-03-1677819600,2023-03-03T00:00:00,Alice Johnson,Webcam,Accesories,5,122.21,611.05,South,False
+778,2023-12-1702530000,2023-12-14T00:00:00,Frank Miller,Headpahens,Accesories,5,36.66,183.3,East,True
+779,2023-03-1679716800,2023-03-25T00:00:00,Carol Davis,Mouse,Accesories,2,286.92,573.84,East,False
+780,2023-01-1673413200,2023-01-11T00:00:00,Alice Johnson,Keyborad,Office Supplies,5,347.08,1735.4,East,True
+781,2023-02-1675746000,2023-02-07T00:00:00,Grace Lee,PenSet,Office Supplies,3,478.8,1436.4,East,False
+782,2023-12-1701579600,2023-12-03T00:00:00,Frank Miller,Monitor,Accesories,2,809.35,1618.7,North,False
+783,2023-07-1689480000,2023-07-16T00:00:00,Carol Davis,Monitor,Electronics,5,878.21,4391.05,South,False
+784,2023-04-1681444800,2023-04-14T00:00:00,Frank Miller,USB-C Cable,Electronics,2,56.87,113.74,Central,True
+785,2023-10-1696651200,2023-10-07T00:00:00,Grace Lee,Keyborad,Office Supplies,1,414.65,414.65,West,True
+786,2023-05-1684987200,2023-05-25T00:00:00,Frank Miller,Monitor,Electronics,2,812.69,1625.38,West,True
+787,2023-11-1699506000,2023-11-09T00:00:00,Alice Johnson,Laptop,Accesories,4,188.59,754.36,East,True
+788,2023-08-1693368000,2023-08-30T00:00:00,Alice Johnson,Webcam,Office Supplies,3,427.82,1283.46,North,False
+789,2023-01-1673931600,2023-01-17T00:00:00,Carol Davis,USB-C Cable,Electronics,4,320.67,1282.68,North,False
+790,2023-12-1703998800,2023-12-31T00:00:00,Frank Miller,Headpahens,Electronics,1,838.56,838.56,North,False
+791,2023-07-1688616000,2023-07-06T00:00:00,Frank Miller,Keyborad,Office Supplies,1,324.84,324.84,East,True
+792,2023-07-1690430400,2023-07-27T00:00:00,Alice Johnson,Notebook,Accesories,2,327.81,655.62,East,False
+793,2023-01-1674450000,2023-01-23T00:00:00,Frank Miller,PenSet,Office Supplies,4,437.67,1750.68,South,False
+794,2023-08-1690862400,2023-08-01T00:00:00,Alice Johnson,Laptop,Electronics,1,315.77,315.77,North,True
+795,2023-01-1674277200,2023-01-21T00:00:00,Carol Davis,Mouse,Accesories,2,41.83,83.66,East,True
+796,2023-10-1697860800,2023-10-21T00:00:00,David BrownEva Wilson,Desk Lamp,Electronics,2,827.46,1654.92,North,True
+797,2023-11-1700370000,2023-11-19T00:00:00,David BrownEva Wilson,PenSet,Office Supplies,5,14.5,72.5,North,False
+798,2023-04-1680926400,2023-04-08T00:00:00,Alice Johnson,Monitor,Office Supplies,5,886.72,4433.6,East,False
+799,2023-06-1687752000,2023-06-26T00:00:00,Henry Taylor,Notebook,Electronics,1,574.65,574.65,West,True
+800,2023-08-1691208000,2023-08-05T00:00:00,Frank Miller,Notebook,Accesories,5,284.09,1420.45,East,True
+801,2023-06-1686542400,2023-06-12T00:00:00,Henry Taylor,Keyborad,Office Supplies,1,506.34,506.34,Central,False
+802,2023-05-1685073600,2023-05-26T00:00:00,Alice Johnson,Monitor,Office Supplies,2,642.18,1284.36,South,False
+803,2023-03-1679716800,2023-03-25T00:00:00,Frank Miller,Laptop,Accesories,1,453.07,453.07,West,True
+804,2023-10-1696737600,2023-10-08T00:00:00,Carol Davis,Desk Lamp,Electronics,4,540.67,2162.68,East,True
+805,2023-08-1693281600,2023-08-29T00:00:00,Grace Lee,Desk Lamp,Electronics,5,509.2,2546.0,North,False
+806,2023-05-1685246400,2023-05-28T00:00:00,David BrownEva Wilson,USB-C Cable,Office Supplies,4,325.68,1302.72,West,False
+807,2023-09-1695441600,2023-09-23T00:00:00,Frank Miller,USB-C Cable,Electronics,3,495.62,1486.86,North,False
+808,2023-01-1674536400,2023-01-24T00:00:00,Henry Taylor,Laptop,Office Supplies,5,254.47,1272.35,West,False
+809,2023-03-1679544000,2023-03-23T00:00:00,David BrownEva Wilson,Keyborad,Office Supplies,1,731.81,731.81,Central,False
+810,2023-05-1682913600,2023-05-01T00:00:00,Grace Lee,Headpahens,Accesories,5,813.07,4065.35,Central,True
+811,2023-02-1677387600,2023-02-26T00:00:00,Grace Lee,Laptop,Electronics,5,782.32,3911.6,East,False
+812,2023-03-1679112000,2023-03-18T00:00:00,Grace Lee,Webcam,Electronics,5,312.57,1562.85,East,True
+813,2023-12-1701579600,2023-12-03T00:00:00,Alice Johnson,Desk Lamp,Electronics,1,357.73,357.73,West,False
+814,2023-01-1674795600,2023-01-27T00:00:00,David BrownEva Wilson,Headpahens,Accesories,4,430.61,1722.44,North,True
+815,2023-03-1677992400,2023-03-05T00:00:00,Alice Johnson,USB-C Cable,Accesories,4,111.81,447.24,East,True
+816,2023-02-1676437200,2023-02-15T00:00:00,Henry Taylor,Notebook,Office Supplies,3,250.54,751.62,Central,True
+817,2023-03-1680148800,2023-03-30T00:00:00,Frank Miller,Monitor,Electronics,5,722.53,3612.65,West,True
+818,2023-01-1673326800,2023-01-10T00:00:00,Alice Johnson,USB-C Cable,Accesories,3,998.27,2994.81,South,True
+819,2023-06-1686715200,2023-06-14T00:00:00,Grace Lee,Laptop,Office Supplies,5,688.51,3442.55,North,True
+820,2023-10-1697083200,2023-10-12T00:00:00,Carol Davis,Monitor,Electronics,3,585.97,1757.91,East,True
+821,2023-01-1674709200,2023-01-26T00:00:00,Alice Johnson,Monitor,Office Supplies,1,162.61,162.61,North,True
+822,2023-06-1687924800,2023-06-28T00:00:00,Grace Lee,Webcam,Accesories,5,658.24,3291.2,East,False
+823,2023-08-1692158400,2023-08-16T00:00:00,Bob Smith,Laptop,Office Supplies,2,997.98,1995.96,Central,False
+824,2023-01-1673586000,2023-01-13T00:00:00,Frank Miller,PenSet,Accesories,5,415.21,2076.05,South,True
+825,2023-05-1684123200,2023-05-15T00:00:00,Alice Johnson,Laptop,Electronics,1,74.48,74.48,East,True
+826,2023-03-1678078800,2023-03-06T00:00:00,Henry Taylor,Desk Lamp,Accesories,5,153.15,765.75,Central,True
+827,2023-12-1702616400,2023-12-15T00:00:00,Henry Taylor,Mouse,Electronics,4,114.11,456.44,Central,True
+828,2023-01-1672635600,2023-01-02T00:00:00,Alice Johnson,Mouse,Office Supplies,2,479.69,959.38,West,True
+829,2023-10-1696132800,2023-10-01T00:00:00,David BrownEva Wilson,Notebook,Electronics,4,941.37,3765.48,East,True
+830,2023-07-1688616000,2023-07-06T00:00:00,Grace Lee,Laptop,Electronics,2,589.17,1178.34,West,False
+831,2023-03-1678424400,2023-03-10T00:00:00,David BrownEva Wilson,Headpahens,Accesories,2,30.25,60.5,East,True
+832,2023-01-1675141200,2023-01-31T00:00:00,Frank Miller,Monitor,Office Supplies,4,500.83,2003.32,East,True
+833,2023-01-1672722000,2023-01-03T00:00:00,Carol Davis,Mouse,Electronics,1,230.96,230.96,East,False
+834,2023-11-1701061200,2023-11-27T00:00:00,Alice Johnson,USB-C Cable,Electronics,5,451.62,2258.1,West,False
+835,2023-05-1684296000,2023-05-17T00:00:00,Grace Lee,Laptop,Accesories,4,413.59,1654.36,East,False
+836,2023-11-1700283600,2023-11-18T00:00:00,Frank Miller,Laptop,Office Supplies,5,565.75,2828.75,Central,False
+837,2023-10-1698724800,2023-10-31T00:00:00,Alice Johnson,Laptop,Office Supplies,1,413.96,413.96,Central,True
+838,2023-05-1683604800,2023-05-09T00:00:00,David BrownEva Wilson,USB-C Cable,Electronics,3,972.48,2917.44,Central,True
+839,2023-10-1697083200,2023-10-12T00:00:00,Henry Taylor,PenSet,Electronics,4,11.31,45.24,East,False
+840,2023-06-1688097600,2023-06-30T00:00:00,Henry Taylor,Monitor,Office Supplies,2,777.04,1554.08,West,False
+841,2023-03-1677992400,2023-03-05T00:00:00,Frank Miller,PenSet,Electronics,1,939.79,939.79,East,False
+842,2023-05-1685419200,2023-05-30T00:00:00,Carol Davis,Monitor,Office Supplies,1,521.95,521.95,South,True
+843,2023-02-1675832400,2023-02-08T00:00:00,Henry Taylor,Desk Lamp,Electronics,4,301.25,1205.0,East,False
+844,2023-12-1702270800,2023-12-11T00:00:00,David BrownEva Wilson,USB-C Cable,Electronics,1,901.82,901.82,West,True
+845,2023-11-1701320400,2023-11-30T00:00:00,Carol Davis,USB-C Cable,Electronics,2,711.14,1422.28,East,True
+846,2023-08-1692331200,2023-08-18T00:00:00,David BrownEva Wilson,Laptop,Accesories,1,493.54,493.54,East,False
+847,2023-09-1694318400,2023-09-10T00:00:00,Henry Taylor,Keyborad,Electronics,1,295.76,295.76,North,False
+848,2023-12-1702184400,2023-12-10T00:00:00,Frank Miller,Notebook,Office Supplies,1,897.67,897.67,South,True
+849,2023-03-1678165200,2023-03-07T00:00:00,Alice Johnson,USB-C Cable,Accesories,3,796.4,2389.2,East,True
+850,2023-05-1685332800,2023-05-29T00:00:00,Frank Miller,Notebook,Office Supplies,3,87.03,261.09,East,False
+851,2023-07-1688270400,2023-07-02T00:00:00,Grace Lee,Keyborad,Electronics,4,649.05,2596.2,Central,True
+852,2023-05-1685246400,2023-05-28T00:00:00,Frank Miller,PenSet,Accesories,3,937.15,2811.45,North,False
+853,2023-10-1697688000,2023-10-19T00:00:00,Grace Lee,Keyborad,Accesories,4,62.01,248.04,West,False
+854,2023-08-1692244800,2023-08-17T00:00:00,Grace Lee,Keyborad,Accesories,3,957.76,2873.28,South,False
+855,2023-06-1687233600,2023-06-20T00:00:00,Grace Lee,USB-C Cable,Electronics,3,671.89,2015.67,North,False
+856,2023-12-1703826000,2023-12-29T00:00:00,Henry Taylor,Notebook,Electronics,1,122.07,122.07,South,False
+857,2023-11-1699333200,2023-11-07T00:00:00,Henry Taylor,USB-C Cable,Accesories,5,713.59,3567.95,West,False
+858,2023-02-1676610000,2023-02-17T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,3,326.07,978.21,Central,True
+859,2023-05-1684209600,2023-05-16T00:00:00,Bob Smith,Notebook,Electronics,2,492.86,985.72,West,False
+860,2023-12-1702443600,2023-12-13T00:00:00,Bob Smith,Monitor,Office Supplies,4,492.44,1969.76,North,False
+861,2023-05-1684728000,2023-05-22T00:00:00,Grace Lee,PenSet,Accesories,1,550.44,550.44,North,True
+862,2023-05-1684296000,2023-05-17T00:00:00,Alice Johnson,Mouse,Office Supplies,3,840.56,2521.68,West,False
+863,2023-03-1679371200,2023-03-21T00:00:00,Frank Miller,Notebook,Electronics,2,623.45,1246.9,East,True
+864,2023-07-1689998400,2023-07-22T00:00:00,Grace Lee,Desk Lamp,Accesories,3,394.99,1184.97,Central,False
+865,2023-08-1692158400,2023-08-16T00:00:00,Henry Taylor,Mouse,Accesories,3,895.14,2685.42,East,False
+866,2023-06-1686110400,2023-06-07T00:00:00,Frank Miller,PenSet,Office Supplies,2,159.25,318.5,West,True
+867,2023-04-1680753600,2023-04-06T00:00:00,Carol Davis,Monitor,Accesories,5,371.1,1855.5,Central,True
+868,2023-07-1689048000,2023-07-11T00:00:00,Frank Miller,USB-C Cable,Office Supplies,2,841.24,1682.48,South,False
+869,2023-12-1702616400,2023-12-15T00:00:00,Bob Smith,PenSet,Electronics,2,47.15,94.3,East,True
+870,2023-07-1688443200,2023-07-04T00:00:00,Carol Davis,Headpahens,Electronics,5,131.51,657.55,North,False
+871,2023-05-1684209600,2023-05-16T00:00:00,Bob Smith,Notebook,Electronics,1,886.92,886.92,North,False
+872,2023-03-1679284800,2023-03-20T00:00:00,Frank Miller,Webcam,Accesories,5,559.54,2797.7,North,True
+873,2023-06-1686196800,2023-06-08T00:00:00,Frank Miller,Headpahens,Electronics,2,661.98,1323.96,North,True
+874,2023-06-1686110400,2023-06-07T00:00:00,Henry Taylor,USB-C Cable,Office Supplies,3,100.89,302.67,West,True
+875,2023-03-1680062400,2023-03-29T00:00:00,Grace Lee,Notebook,Accesories,4,111.71,446.84,South,True
+876,2023-07-1690084800,2023-07-23T00:00:00,Carol Davis,USB-C Cable,Office Supplies,3,283.53,850.59,West,True
+877,2023-03-1677992400,2023-03-05T00:00:00,Henry Taylor,PenSet,Electronics,5,784.07,3920.35,West,True
+878,2023-03-1678078800,2023-03-06T00:00:00,Alice Johnson,Headpahens,Accesories,1,170.13,170.13,West,True
+879,2023-05-1684728000,2023-05-22T00:00:00,Bob Smith,Keyborad,Accesories,3,267.16,801.48,West,False
+880,2023-11-1700888400,2023-11-25T00:00:00,David BrownEva Wilson,Monitor,Office Supplies,4,257.89,1031.56,East,False
+881,2023-09-1694750400,2023-09-15T00:00:00,Alice Johnson,Laptop,Electronics,3,618.79,1856.37,Central,True
+882,2023-01-1673154000,2023-01-08T00:00:00,Grace Lee,Monitor,Office Supplies,4,553.38,2213.52,Central,True
+883,2023-10-1696824000,2023-10-09T00:00:00,Frank Miller,Keyborad,Accesories,1,83.58,83.58,Central,False
+884,2023-07-1689998400,2023-07-22T00:00:00,Grace Lee,Webcam,Electronics,3,269.43,808.29,North,True
+885,2023-01-1672808400,2023-01-04T00:00:00,Bob Smith,USB-C Cable,Electronics,3,205.83,617.49,North,False
+886,2023-12-1703394000,2023-12-24T00:00:00,David BrownEva Wilson,Webcam,Office Supplies,3,388.38,1165.14,East,False
+887,2023-03-1677992400,2023-03-05T00:00:00,Henry Taylor,Keyborad,Accesories,4,62.51,250.04,North,True
+888,2023-11-1699070400,2023-11-04T00:00:00,Frank Miller,USB-C Cable,Electronics,4,481.11,1924.44,Central,True
+889,2023-06-1688011200,2023-06-29T00:00:00,Bob Smith,Headpahens,Office Supplies,3,832.18,2496.54,North,True
+890,2023-08-1692244800,2023-08-17T00:00:00,Carol Davis,Laptop,Office Supplies,1,73.89,73.89,East,False
+891,2023-06-1685764800,2023-06-03T00:00:00,David BrownEva Wilson,USB-C Cable,Office Supplies,4,131.45,525.8,East,False
+892,2023-09-1694750400,2023-09-15T00:00:00,Grace Lee,PenSet,Electronics,4,308.25,1233.0,West,False
+893,2023-07-1690689600,2023-07-30T00:00:00,Bob Smith,Webcam,Accesories,5,63.69,318.45,Central,False
+894,2023-04-1680408000,2023-04-02T00:00:00,Grace Lee,Monitor,Office Supplies,5,713.21,3566.05,South,False
+895,2023-07-1688443200,2023-07-04T00:00:00,Grace Lee,Headpahens,Office Supplies,2,320.92,641.84,West,True
+896,2023-04-1681012800,2023-04-09T00:00:00,Frank Miller,Monitor,Electronics,5,979.54,4897.7,Central,True
+897,2023-02-1676696400,2023-02-18T00:00:00,Grace Lee,Mouse,Accesories,2,304.87,609.74,North,True
+898,2023-01-1672635600,2023-01-02T00:00:00,Carol Davis,Desk Lamp,Accesories,1,591.39,591.39,West,True
+899,2023-09-1696046400,2023-09-30T00:00:00,Carol Davis,Laptop,Accesories,5,958.69,4793.45,North,True
+900,2023-02-1676782800,2023-02-19T00:00:00,Bob Smith,Monitor,Electronics,2,287.98,575.96,East,False
+901,2023-12-1703134800,2023-12-21T00:00:00,David BrownEva Wilson,Headpahens,Accesories,2,594.52,1189.04,Central,True
+902,2023-01-1675141200,2023-01-31T00:00:00,Bob Smith,Webcam,Electronics,3,216.19,648.57,East,True
+903,2023-11-1700629200,2023-11-22T00:00:00,Bob Smith,Keyborad,Office Supplies,5,90.7,453.5,North,False
+904,2023-08-1691640000,2023-08-10T00:00:00,Carol Davis,USB-C Cable,Electronics,5,923.94,4619.7,North,True
+905,2023-08-1690862400,2023-08-01T00:00:00,Alice Johnson,Webcam,Electronics,1,536.5,536.5,Central,True
+906,2023-04-1680494400,2023-04-03T00:00:00,Alice Johnson,Keyborad,Office Supplies,4,567.47,2269.88,North,False
+907,2023-12-1701579600,2023-12-03T00:00:00,Grace Lee,Webcam,Office Supplies,2,204.93,409.86,East,True
+908,2023-11-1700629200,2023-11-22T00:00:00,Henry Taylor,USB-C Cable,Accesories,3,786.33,2358.99,South,False
+909,2023-12-1701838800,2023-12-06T00:00:00,Grace Lee,Webcam,Electronics,3,127.08,381.24,East,False
+910,2023-11-1701234000,2023-11-29T00:00:00,Bob Smith,USB-C Cable,Electronics,1,418.48,418.48,East,False
+911,2023-02-1675659600,2023-02-06T00:00:00,Henry Taylor,Monitor,Electronics,5,668.03,3340.15,West,True
+912,2023-07-1689307200,2023-07-14T00:00:00,Frank Miller,Webcam,Office Supplies,1,945.4,945.4,East,False
+913,2023-11-1700974800,2023-11-26T00:00:00,Bob Smith,PenSet,Accesories,2,868.33,1736.66,North,False
+914,2023-11-1701147600,2023-11-28T00:00:00,Carol Davis,PenSet,Electronics,1,994.52,994.52,South,True
+915,2023-12-1703566800,2023-12-26T00:00:00,Henry Taylor,Webcam,Electronics,1,261.27,261.27,South,False
+916,2023-05-1684123200,2023-05-15T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,5,904.82,4524.1,North,False
+917,2023-01-1673586000,2023-01-13T00:00:00,Grace Lee,Notebook,Accesories,5,99.66,498.3,South,True
+918,2023-10-1696737600,2023-10-08T00:00:00,Bob Smith,Monitor,Office Supplies,2,429.34,858.68,West,True
+919,2023-05-1684728000,2023-05-22T00:00:00,Henry Taylor,Desk Lamp,Electronics,2,763.42,1526.84,Central,False
+920,2023-11-1699070400,2023-11-04T00:00:00,Henry Taylor,Notebook,Electronics,5,30.15,150.75,West,True
+921,2023-01-1674104400,2023-01-19T00:00:00,Frank Miller,USB-C Cable,Electronics,5,213.18,1065.9,North,True
+922,2023-08-1691208000,2023-08-05T00:00:00,Alice Johnson,Desk Lamp,Electronics,1,667.48,667.48,North,True
+923,2023-11-1699678800,2023-11-11T00:00:00,Carol Davis,Notebook,Office Supplies,2,912.87,1825.74,North,True
+924,2023-10-1697688000,2023-10-19T00:00:00,David BrownEva Wilson,Notebook,Electronics,4,514.94,2059.76,East,True
+925,2023-06-1686715200,2023-06-14T00:00:00,Alice Johnson,USB-C Cable,Accesories,2,904.82,1809.64,West,True
+926,2023-11-1700629200,2023-11-22T00:00:00,Henry Taylor,Keyborad,Office Supplies,2,877.44,1754.88,North,False
+927,2023-08-1691208000,2023-08-05T00:00:00,David BrownEva Wilson,Notebook,Accesories,5,698.98,3494.9,Central,False
+928,2023-03-1680148800,2023-03-30T00:00:00,Henry Taylor,Laptop,Accesories,3,35.77,107.31,North,False
+929,2023-01-1673845200,2023-01-16T00:00:00,Alice Johnson,Laptop,Office Supplies,1,285.12,285.12,West,False
+930,2023-03-1680148800,2023-03-30T00:00:00,David BrownEva Wilson,Notebook,Accesories,2,649.67,1299.34,North,False
+931,2023-04-1680321600,2023-04-01T00:00:00,Henry Taylor,Mouse,Electronics,3,288.47,865.41,Central,True
+932,2023-09-1695355200,2023-09-22T00:00:00,Bob Smith,PenSet,Accesories,5,662.08,3310.4,North,True
+933,2023-04-1682740800,2023-04-29T00:00:00,David BrownEva Wilson,Mouse,Office Supplies,4,448.91,1795.64,North,False
+934,2023-02-1676610000,2023-02-17T00:00:00,Carol Davis,Keyborad,Accesories,3,183.18,549.54,Central,False
+935,2023-05-1683950400,2023-05-13T00:00:00,Bob Smith,Laptop,Electronics,4,783.59,3134.36,West,False
+936,2023-03-1679112000,2023-03-18T00:00:00,David BrownEva Wilson,Headpahens,Electronics,3,170.39,511.17,Central,True
+937,2023-01-1672635600,2023-01-02T00:00:00,Grace Lee,PenSet,Electronics,1,133.97,133.97,East,True
+938,2023-12-1702098000,2023-12-09T00:00:00,Grace Lee,Monitor,Electronics,1,201.19,201.19,East,True
+939,2023-04-1682222400,2023-04-23T00:00:00,Bob Smith,Headpahens,Accesories,3,623.75,1871.25,South,False
+940,2023-07-1690516800,2023-07-28T00:00:00,Grace Lee,Mouse,Electronics,5,574.94,2874.7,Central,False
+941,2023-07-1688702400,2023-07-07T00:00:00,Henry Taylor,Webcam,Office Supplies,4,725.83,2903.32,West,True
+942,2023-04-1680667200,2023-04-05T00:00:00,Frank Miller,Notebook,Electronics,3,542.95,1628.85,North,False
+943,2023-07-1690171200,2023-07-24T00:00:00,Henry Taylor,USB-C Cable,Electronics,5,735.57,3677.85,East,False
+944,2023-04-1682308800,2023-04-24T00:00:00,Henry Taylor,Desk Lamp,Office Supplies,4,328.33,1313.32,Central,False
+945,2023-09-1695182400,2023-09-20T00:00:00,Henry Taylor,Keyborad,Accesories,4,32.77,131.08,West,False
+946,2023-04-1680494400,2023-04-03T00:00:00,Frank Miller,Keyborad,Office Supplies,2,69.78,139.56,West,True
+947,2023-09-1694836800,2023-09-16T00:00:00,Alice Johnson,PenSet,Accesories,3,389.74,1169.22,Central,False
+948,2023-07-1689220800,2023-07-13T00:00:00,Henry Taylor,USB-C Cable,Office Supplies,5,837.63,4188.15,Central,True
+949,2023-05-1683086400,2023-05-03T00:00:00,Alice Johnson,Monitor,Electronics,2,816.33,1632.66,East,False
+950,2023-06-1686628800,2023-06-13T00:00:00,Carol Davis,Keyborad,Accesories,1,893.99,893.99,West,True
+951,2023-05-1684296000,2023-05-17T00:00:00,Bob Smith,Monitor,Electronics,4,616.71,2466.84,Central,True
+952,2023-11-1700283600,2023-11-18T00:00:00,Carol Davis,PenSet,Accesories,4,720.13,2880.52,East,True
+953,2023-12-1702702800,2023-12-16T00:00:00,Grace Lee,USB-C Cable,Accesories,2,73.49,146.98,Central,True
+954,2023-09-1694059200,2023-09-07T00:00:00,Bob Smith,Headpahens,Electronics,1,533.05,533.05,Central,False
+955,2023-06-1688011200,2023-06-29T00:00:00,Henry Taylor,Keyborad,Office Supplies,4,558.98,2235.92,Central,True
+956,2023-01-1673499600,2023-01-12T00:00:00,Henry Taylor,Mouse,Electronics,4,91.01,364.04,North,True
+957,2023-09-1694664000,2023-09-14T00:00:00,Frank Miller,USB-C Cable,Electronics,4,246.7,986.8,Central,True
+958,2023-09-1694750400,2023-09-15T00:00:00,David BrownEva Wilson,Monitor,Accesories,1,984.97,984.97,East,False
+959,2023-07-1689912000,2023-07-21T00:00:00,Alice Johnson,Notebook,Office Supplies,3,997.12,2991.36,South,False
+960,2023-11-1700197200,2023-11-17T00:00:00,Henry Taylor,Laptop,Office Supplies,5,36.44,182.2,East,False
+961,2023-07-1690776000,2023-07-31T00:00:00,Henry Taylor,USB-C Cable,Electronics,1,773.98,773.98,South,True
+962,2023-01-1673586000,2023-01-13T00:00:00,Grace Lee,Notebook,Office Supplies,1,617.95,617.95,North,True
+963,2023-03-1679025600,2023-03-17T00:00:00,Alice Johnson,PenSet,Electronics,3,418.86,1256.58,East,True
+964,2023-01-1673499600,2023-01-12T00:00:00,David BrownEva Wilson,Headpahens,Electronics,5,389.93,1949.65,Central,True
+965,2023-05-1683864000,2023-05-12T00:00:00,Henry Taylor,Mouse,Office Supplies,5,619.84,3099.2,North,True
+966,2023-11-1700802000,2023-11-24T00:00:00,Grace Lee,Laptop,Electronics,4,146.17,584.68,West,False
+967,2023-12-1701925200,2023-12-07T00:00:00,Grace Lee,Webcam,Accesories,2,403.63,807.26,South,True
+968,2023-01-1674795600,2023-01-27T00:00:00,David BrownEva Wilson,Laptop,Office Supplies,4,13.82,55.28,West,True
+969,2023-09-1693886400,2023-09-05T00:00:00,Frank Miller,PenSet,Office Supplies,2,912.65,1825.3,South,False
+970,2023-03-1679889600,2023-03-27T00:00:00,Frank Miller,Keyborad,Electronics,3,94.72,284.16,North,True
+971,2023-03-1678251600,2023-03-08T00:00:00,Alice Johnson,PenSet,Electronics,1,919.79,919.79,East,True
+972,2023-08-1692072000,2023-08-15T00:00:00,David BrownEva Wilson,USB-C Cable,Accesories,4,578.84,2315.36,East,False
+973,2023-02-1676437200,2023-02-15T00:00:00,Grace Lee,Webcam,Accesories,5,896.5,4482.5,North,False
+974,2023-11-1699765200,2023-11-12T00:00:00,Bob Smith,Notebook,Office Supplies,2,697.53,1395.06,Central,False
+975,2023-01-1673758800,2023-01-15T00:00:00,Bob Smith,Laptop,Office Supplies,4,968.41,3873.64,South,False
+976,2023-01-1673845200,2023-01-16T00:00:00,Frank Miller,Headpahens,Accesories,3,478.39,1435.17,South,False
+977,2023-04-1680494400,2023-04-03T00:00:00,David BrownEva Wilson,Keyborad,Office Supplies,1,75.18,75.18,South,True
+978,2023-12-1701493200,2023-12-02T00:00:00,Carol Davis,Laptop,Office Supplies,3,719.87,2159.61,North,False
+979,2023-12-1703826000,2023-12-29T00:00:00,Henry Taylor,Notebook,Electronics,4,567.5,2270.0,West,False
+980,2023-09-1696046400,2023-09-30T00:00:00,Carol Davis,Monitor,Electronics,2,978.57,1957.14,West,True
+981,2023-04-1681790400,2023-04-18T00:00:00,Frank Miller,Webcam,Office Supplies,4,118.57,474.28,West,False
+982,2023-01-1672808400,2023-01-04T00:00:00,Carol Davis,Mouse,Accesories,4,253.83,1015.32,West,False
+983,2023-09-1695009600,2023-09-18T00:00:00,Frank Miller,Webcam,Accesories,4,995.88,3983.52,North,True
+984,2023-12-1703221200,2023-12-22T00:00:00,Bob Smith,PenSet,Office Supplies,2,966.01,1932.02,South,True
+985,2023-05-1685332800,2023-05-29T00:00:00,Alice Johnson,Desk Lamp,Electronics,2,521.95,1043.9,North,True
+986,2023-07-1689134400,2023-07-12T00:00:00,Frank Miller,PenSet,Office Supplies,4,140.51,562.04,East,False
+987,2023-11-1701061200,2023-11-27T00:00:00,Grace Lee,PenSet,Electronics,4,572.09,2288.36,West,True
+988,2023-03-1679976000,2023-03-28T00:00:00,Henry Taylor,PenSet,Electronics,1,27.1,27.1,West,True
+989,2023-10-1696392000,2023-10-04T00:00:00,Bob Smith,Webcam,Office Supplies,3,457.88,1373.64,East,True
+990,2023-10-1697256000,2023-10-14T00:00:00,Grace Lee,Monitor,Accesories,1,768.1,768.1,East,False
+991,2023-06-1686024000,2023-06-06T00:00:00,Alice Johnson,Desk Lamp,Electronics,1,867.33,867.33,Central,True
+992,2023-04-1680408000,2023-04-02T00:00:00,Henry Taylor,USB-C Cable,Electronics,1,908.8,908.8,West,False
+993,2023-08-1693195200,2023-08-28T00:00:00,Grace Lee,Notebook,Office Supplies,4,872.28,3489.12,North,True
+994,2023-03-1677819600,2023-03-03T00:00:00,Henry Taylor,Monitor,Office Supplies,5,454.68,2273.4,East,True
+995,2023-07-1690344000,2023-07-26T00:00:00,Grace Lee,Notebook,Accesories,1,277.5,277.5,East,True
+996,2023-04-1682049600,2023-04-21T00:00:00,Alice Johnson,Webcam,Office Supplies,5,353.67,1768.35,West,False
+997,2023-03-1679371200,2023-03-21T00:00:00,Frank Miller,Notebook,Electronics,5,390.48,1952.4,West,False
+998,2023-05-1685246400,2023-05-28T00:00:00,Frank Miller,Keyborad,Accesories,1,81.07,81.07,Central,False
+999,2023-01-1674622800,2023-01-25T00:00:00,Carol Davis,Monitor,Office Supplies,1,985.39,985.39,West,True
+1000,2023-03-1680148800,2023-03-30T00:00:00,Frank Miller,PenSet,Electronics,2,768.57,1537.14,Central,False

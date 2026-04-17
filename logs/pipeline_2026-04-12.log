@@ -1,0 +1,331 @@
+2026-04-12 08:44:37 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:44:37 - __main__ - INFO - Pipeline started at 2026-04-12 08:44:37.376420
+2026-04-12 08:44:37 - __main__ - INFO - extracting from data/raw/trasactions20260408.csv
+2026-04-12 08:44:37 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:44:37 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:44:37 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:44:37 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:44:37 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:44:37 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:44:37 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:44:37 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:44:37 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:44:37 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:44:37 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:44:37 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/August/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/September/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/July/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/November/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/May/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/March/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/December/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/February/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/April/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/June/sales2026-04-12_08-44-37.parquet', 'data/processed/2023/January/sales2026-04-12_08-44-37.parquet', 'data/processed/2024/January/sales2026-04-12_08-44-37.parquet'], 'partitions': 13}
+2026-04-12 08:44:37 - __main__ - CRITICAL - Pipeline failed: Destination path 'data/archived/sales2026-04-12_08-44-37.parquet' already exists
+Traceback (most recent call last):
+  File "/home/saul-dev/project_Zone/normal_project/project_1/main.py", line 72, in main
+    loader.archive(result['files_loaded'])
+  File "/home/saul-dev/project_Zone/normal_project/project_1/pipeline/load/parquet_loader.py", line 93, in archive
+    shutil.move(file, self.path_to_archived)
+  File "/usr/lib/python3.11/shutil.py", line 851, in move
+    raise Error("Destination path '%s' already exists" % real_dst)
+shutil.Error: Destination path 'data/archived/sales2026-04-12_08-44-37.parquet' already exists
+2026-04-12 08:48:42 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:48:42 - __main__ - INFO - Pipeline started at 2026-04-12 08:48:42.584705
+2026-04-12 08:48:42 - __main__ - INFO - extracting from data/raw/trasactions20260408.csv
+2026-04-12 08:48:42 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:48:42 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:48:42 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:48:42 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:48:42 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:48:42 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:48:42 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:48:42 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:48:42 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:48:42 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:48:42 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:48:42 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/August/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/September/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/July/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/November/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/May/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/March/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/December/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/February/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/April/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/June/sales2026-04-12_08-48-42.parquet', 'data/processed/2023/January/sales2026-04-12_08-48-42.parquet', 'data/processed/2024/January/sales2026-04-12_08-48-42.parquet'], 'partitions': 13}
+2026-04-12 08:48:42 - __main__ - CRITICAL - Pipeline failed: 'succesfull'
+Traceback (most recent call last):
+  File "/home/saul-dev/project_Zone/normal_project/project_1/main.py", line 72, in main
+    if result["succesfull"]:
+       ~~~~~~^^^^^^^^^^^^^^
+KeyError: 'succesfull'
+2026-04-12 08:50:38 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:50:38 - __main__ - INFO - Pipeline started at 2026-04-12 08:50:38.226680
+2026-04-12 08:50:38 - __main__ - INFO - extracting from data/raw/trasactions20260408.csv
+2026-04-12 08:50:38 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:50:38 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:50:38 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:50:38 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:50:38 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:50:38 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:50:38 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:50:38 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:50:38 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:50:38 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:50:38 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:50:38 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/August/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/September/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/July/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/November/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/May/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/March/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/December/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/February/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/April/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/June/sales2026-04-12_08-50-38.parquet', 'data/processed/2023/January/sales2026-04-12_08-50-38.parquet', 'data/processed/2024/January/sales2026-04-12_08-50-38.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:50:38 - __main__ - CRITICAL - Pipeline failed: 'PosixPath' object is not iterable
+Traceback (most recent call last):
+  File "/home/saul-dev/project_Zone/normal_project/project_1/main.py", line 73, in main
+    loader.archive(file_path)
+  File "/home/saul-dev/project_Zone/normal_project/project_1/pipeline/load/parquet_loader.py", line 93, in archive
+    for file in files:
+TypeError: 'PosixPath' object is not iterable
+2026-04-12 08:54:03 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:54:03 - __main__ - INFO - Pipeline started at 2026-04-12 08:54:03.820600
+2026-04-12 08:54:03 - __main__ - INFO - extracting from data/raw/trasactions20260408.csv
+2026-04-12 08:54:03 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:54:03 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:54:03 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:54:03 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:54:03 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:54:03 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:54:03 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:54:03 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:54:03 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:54:03 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/August/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/September/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/July/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/November/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/May/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/March/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/December/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/February/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/April/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/June/sales2026-04-12_08-54-03.parquet', 'data/processed/2023/January/sales2026-04-12_08-54-03.parquet', 'data/processed/2024/January/sales2026-04-12_08-54-03.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:54:03 - __main__ - INFO - pipeline completed in 0.13 seconds
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - load: 0.09 seconds
+2026-04-12 08:54:03 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:58 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:56:58 - __main__ - INFO - Pipeline started at 2026-04-12 08:56:58.958884
+2026-04-12 08:56:58 - __main__ - INFO - extracting from data/raw/trasactions20260412.csv
+2026-04-12 08:56:58 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:56:58 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:56:58 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:56:58 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:56:58 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:56:58 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:58 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:56:58 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:58 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/August/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/September/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/July/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/November/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/May/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/March/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/December/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/February/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/April/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/June/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/January/sales2026-04-12_08-56-59.parquet', 'data/processed/2024/January/sales2026-04-12_08-56-59.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:56:59 - __main__ - INFO - pipeline completed in 0.13 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - load: 0.10 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - extracting from data/raw/trasactions20260410.csv
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/August/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/September/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/July/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/November/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/May/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/March/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/December/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/February/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/April/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/June/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/January/sales2026-04-12_08-56-59.parquet', 'data/processed/2024/January/sales2026-04-12_08-56-59.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:56:59 - __main__ - INFO - pipeline completed in 0.24 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - load: 0.09 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - extracting from data/raw/trasactions20260411.csv
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/August/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/September/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/July/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/November/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/May/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/March/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/December/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/February/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/April/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/June/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/January/sales2026-04-12_08-56-59.parquet', 'data/processed/2024/January/sales2026-04-12_08-56-59.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:56:59 - __main__ - INFO - pipeline completed in 0.36 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - load: 0.09 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - extracting from data/raw/trasactions20260408.csv
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/August/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/September/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/July/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/November/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/May/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/March/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/December/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/February/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/April/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/June/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/January/sales2026-04-12_08-56-59.parquet', 'data/processed/2024/January/sales2026-04-12_08-56-59.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:56:59 - __main__ - INFO - pipeline completed in 0.48 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - load: 0.08 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - extracting from data/raw/trasactions20260409.csv
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:56:59 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:56:59 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:56:59 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:56:59 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:56:59 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/August/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/September/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/July/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/November/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/May/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/March/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/December/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/February/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/April/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/June/sales2026-04-12_08-56-59.parquet', 'data/processed/2023/January/sales2026-04-12_08-56-59.parquet', 'data/processed/2024/January/sales2026-04-12_08-56-59.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:56:59 - __main__ - INFO - pipeline completed in 0.59 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - METRICS REPORT: unknown
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - extract: 0.00 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - transform: 0.03 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - load: 0.09 seconds
+2026-04-12 08:56:59 - pipeline.common.metrics - INFO - ============================================================
+2026-04-12 08:59:52 - root - INFO - Logging initializing at INFO level
+2026-04-12 08:59:52 - __main__ - INFO - Pipeline started at 2026-04-12 08:59:52.528316
+2026-04-12 08:59:52 - __main__ - INFO - extracting from data/raw/trasactions20260412.csv
+2026-04-12 08:59:52 - pipeline.extract.csv_extractor - INFO - ============================================================
+2026-04-12 08:59:52 - pipeline.extract.csv_extractor - INFO - Extracting row data
+2026-04-12 08:59:52 - pipeline.extract.csv_extractor - INFO - Extracting small file 0.10 mb, processingin by a batch
+2026-04-12 08:59:52 - pipeline.extract.extract_utils - INFO - End of extracting row data
+2026-04-12 08:59:52 - pipeline.extract.extract_utils - INFO - ============================================================
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - INFO - Cleaning raw data
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - INFO - 
+            Transfomation Completed:
+            -Processed: 1000
+            -Passed: 807
+            -Quarentine: 193
+            -Sucess Rate: 80.7%  
+            
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - WARNING - saving 193 bad records to data/quarentine
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - INFO - End of cleaning raw data
+2026-04-12 08:59:52 - pipeline.transform.clean_transactions - INFO - ============================================================
+2026-04-12 08:59:52 - __main__ - INFO - Cleaned 807 records
+2026-04-12 08:59:52 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:59:52 - pipeline.load.parquet_loader - INFO - Loading cleaned data
+2026-04-12 08:59:52 - pipeline.load.parquet_loader - INFO - End of loading cleaned data
+2026-04-12 08:59:52 - pipeline.load.parquet_loader - INFO - ============================================================
+2026-04-12 08:59:52 - __main__ - INFO - Loaded to {'loaded': 807, 'files_loaded': ['data/processed/2023/October/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/August/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/September/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/July/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/November/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/May/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/March/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/December/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/February/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/April/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/June/sales2026-04-12_08-59-52.parquet', 'data/processed/2023/January/sales2026-04-12_08-59-52.parquet', 'data/processed/2024/January/sales2026-04-12_08-59-52.parquet'], 'partitions': 13, 'sucessful': True}
+2026-04-12 08:59:52 - __main__ - CRITICAL - Pipeline failed: Destination path 'data/archived/trasactions20260412.csv' already exists
+Traceback (most recent call last):
+  File "/home/saul-dev/project_Zone/normal_project/project_1/main.py", line 77, in main
+    loader.archive(file_path)
+  File "/home/saul-dev/project_Zone/normal_project/project_1/pipeline/load/parquet_loader.py", line 94, in archive
+    shutil.move(file, self.path_to_archived)
+  File "/usr/lib/python3.11/shutil.py", line 851, in move
+    raise Error("Destination path '%s' already exists" % real_dst)
+shutil.Error: Destination path 'data/archived/trasactions20260412.csv' already exists
